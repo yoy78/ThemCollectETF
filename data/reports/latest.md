@@ -1,19 +1,10 @@
-# Digest thematique - 2026-12-06
+# Digest thematique - 2026-12-07
 
 ## Avertissements
-- **news_rss** (rotation sectorielle ETF): Erreur de collecte pour 'rotation sectorielle ETF': HTTP Error 429: Too Many Requests
-
-## Signaux faibles (actualite)
-### collecte fonds thematiques
-- [Réallocation de portefeuille : le pari des ETF thématiques (VanEck) - Boursorama](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQnZ1bENrblFRWG50bDl2LUVWYUVZb2drWXdtd2Y1Q2FMOVJYOElYWjh1UnprRmlzVVU2eURJVjFjLXBRSlFqclE1V2FLNlVUNzFjRVowaUtkUmNzY2ZxekJvZ3dDV1ZpTHRsYUN1ZjZVd2x2VmtsRjdWaDFCcE56OTRtdm5IVS1ZcVdZb2cyY1RjOS0xVGdZamwxQTEzemowSWFpZXJqSUhxcEtkTTdiTEduZzY2VHBFS3pqT056VUF0ZzdlZ2NuTGZKUTFhSDdfM2Y4MUVkVmzSAd4BQVVfeXFMUDd4a2RPX0huUWs5NzdDY2tGS2IyQmhyQ1gzSlZKZzd6RzlRMjBaZGVzMm5KS250YXRTMlpYUjZud3FLR0kwX21pYlZ1Tl9Mc3VHSlRxQnQwMEFBTTN2UERRc1pzUlZKcDByR2pzU291RnlKUWdnYlRHRTUzWENpZVlpOExkemF4QkZ3a2p5MEFncjFyallhR0x2dEhsUmotbkFULXNrYTlFMHMtYnprRXF6eWhlRGNpY0VUSldFam1fTlhfQThGdU1Fc2dlWnl3VF8wWG9heXRkRWNTSXBn?oc=5)
-- [Cybersécurité, intelligence artificielle et souveraineté : quels sont les thèmes porteurs pour les ETF en 2026 - Les Echos](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNaWxaSHQwcXItSmNBa1RGLTBucGFfTGE3cEJNb2JQMWtuNENaUHNETWhKem9XS1dmUGVLUDQ3RGU5SkJEN1RDNjVjaDd0M1BUOHZlUFQwakFVU19pYWl2Ulg1eGlLUlpyTDFISlRjWXk2NmZ2T2JjMUhCbjFqLWQxNXg3VnNOdWtzRkljRFhoYllEbURQeWlJejNSQ01nejhGd0cxUWEzclhaaVpwSFV2WmNGcl9FQ3Nmc3VhQnJPa1l0a0Fic01waGN3ajdDOG1XOUtheU54VWNaV01ZT25IOUhXTzcyLUZ3eHhQQ05ETk5IQQ?oc=5)
-
-### palmares fonds thematiques
-- [Fonds défense – Bonne résistance et potentiel intact - News Asset Pro](https://news.google.com/rss/articles/CBMikwFBVV95cUxQaXNTdER2QTdNbnZLaDZ0VXZvOGVCQktleE5RQ3JsYWlubHdQQmE0OUNUYmFtaG15QU9aNk5YQ05qdm9pY1k4Mnc3bnVGZ1AtTnNWdGVqUFZhZk53WnNGa2ZoekVjT0t6Nk41dE5kWGlkaEJEQlZyMFdyUDBoVEhXaWtDemliLXZOSllRRnlCbHJGTVk?oc=5)
-
-### Amundi ETF flux marche
-- [Amundi : le marché des ETF UCITS porté par le dynamisme des actions durant l'été - Bourse Direct](https://news.google.com/rss/articles/CBMirwJBVV95cUxPVVZubU5rcnd1MjQwaXQyY1d6VXUzSHZ4Mkp4M2doSGFBNkVSRXhJRkdBVkhRSFJVSFNjcFQ2MlZrNVhuR2k0dVRaUk9mcm5mSjNLTEtLTTUzSjZWdjdDd2pyS1RWbnVmTExPRzR2NGJpTlZtQ2U4dV9lSnhWSFpVY3J2QVlkN19tTWMzWDZ6V2JydS14SWV0ZkdOTmxHMXMwdFhSRXhINEs4YU5KZWVqRlRBbHRUal92eHU0cVpzY0FmMVNyT2l1cUZRbFEtLW50bGk1VXB1Wmk1V0ZuUUVybkNHNTUwQkVoMjg0VjJvdi1GVzJBTURMakNHZzd6UldvdFp3NUJjZVJjRWhTbDJKeFVfaEU4NGR1UlVUU1VDQnpMRWl5Z1ZfYTg4TGF3blE?oc=5)
-- [L’impressionnante percée des ETF actifs devrait se poursuivre en 2027 - allnews.ch](https://news.google.com/rss/articles/CBMirwFBVV95cUxPS25vQTBsODgwSVEyQkFWUldWSmVQRVp6OU90Q2lqNHZEUFdmNjdzazdKN2VZZlktaktPWmJVZHV3cm1HZVBCSmNfX3VTRVBGd052NlMzVDNFMmxyYzNMM1FIOGNGdlJJRWhPTVRyS0E0M1RRbTh4d2luQ2laUFZZVE1hOV9TTjZsaUZhSjlJODU3Qk8wMkRZM1lfN2w4M2pQZy1TSGRQTVlqUFJLMEo0?oc=5)
-
-### Morningstar collecte ETF Europe
-- [Les fonds gérés passivement surpassent leurs homologues actifs dans la plupart des catégories. - Morningstar](https://news.google.com/rss/articles/CBMixwFBVV95cUxNR1BYaEw5T2pnQVRUSjl1NXZXTmtzT3J4OE5Wb2RucjItRkhYZllpOU5NaU9TRDhNOGw5a2pXbmVVMENpb3VRYlk3VHYxNFhqbUY3X2ZrM1pldWJLV3c0MTVzTVJRdTEwR214S3hueXBMM2lVS1J3RUgxSzg0TFRkYWtBT2dnMUZZa2NaREN3NEFVZ0RMb1BOUzNhZFFUajIzalBONGprdDctMFBYWk5FR0l3enVYVDljWkhRcEhTYmpEUFlnTll3?oc=5)
+- **news_rss** (rotation sectorielle ETF): Erreur de collecte pour 'rotation sectorielle ETF': HTTP Error 503: Service Unavailable
+- **news_rss** (collecte fonds thematiques): Erreur de collecte pour 'collecte fonds thematiques': HTTP Error 503: Service Unavailable
+- **news_rss** (flux ETF thematique): Erreur de collecte pour 'flux ETF thematique': HTTP Error 429: Too Many Requests
+- **news_rss** (palmares fonds thematiques): Erreur de collecte pour 'palmares fonds thematiques': HTTP Error 503: Service Unavailable
+- **news_rss** (Amundi ETF flux marche): Erreur de collecte pour 'Amundi ETF flux marche': HTTP Error 503: Service Unavailable
+- **news_rss** (Morningstar collecte ETF Europe): Erreur de collecte pour 'Morningstar collecte ETF Europe': HTTP Error 503: Service Unavailable
+- **news_rss** (L'Agefi ETF thematique): Erreur de collecte pour 'L'Agefi ETF thematique': HTTP Error 503: Service Unavailable
