@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "items": [
     {
       "category": "rotation sectorielle ETF",
       "id": "9679f46b2a150336",
       "label": "« Les marchés ont toujours raison, mais ils n'ont pas tous les jours raison » - Les Echos",
       "metadata": {
-        "published": "Tue, 08 Dec 2026 16:54:05 GMT",
+        "published": "Tue, 08 Dec 2026 16:54:12 GMT",
         "publisher": "Les Echos"
       },
       "source": "news_rss",
@@ -157,17 +157,6 @@
     },
     {
       "category": "collecte fonds thematiques",
-      "id": "0fefc09e466c7eb6",
-      "label": "VanEck a collecté plus de 13 milliards de dollars depuis le début de l’année pour sa gamme d’ETF Ucits - L'Agefi",
-      "metadata": {
-        "published": "Thu, 15 Oct 2026 07:00:00 GMT",
-        "publisher": "L'Agefi"
-      },
-      "source": "news_rss",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVGQ0ODZtWGNnOE9WSUNzT0lCX2JJOU1KS0xBT3B4Ql9GZUFIX1h2MHA2X21DcjluS2pzTkN3cFc4aFVQVkdDdkgwMi1hVUJUVV9EZDVydF9HQjA2U3VKS3FfdXZYZXRUWV8tLXZ2TnZUZkIzUkVYMHVCNW9kOW5ZT0pOYjVQRm5RNjI5ODVSbi16bDd3QUJWVW15RDNfeU5sY0YxYm5ZUUU1M0cyZWlNTWp2TS1CSXhQTnVtWnFPMFYwZ0E?oc=5"
-    },
-    {
-      "category": "collecte fonds thematiques",
       "id": "071cacd3a3c9b67b",
       "label": "Gestion d'actifs : VanEck s'impose parmi les champions de la collecte en Europe - Les Echos",
       "metadata": {
@@ -176,6 +165,17 @@
       },
       "source": "news_rss",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQ0JHVXNXNk1qSW9qaDlTRXpONTVUTGxhWDdnYWJLREdtUm1hRTZjdGtPUGJHcmJnS1poeXcyUk01ME9kbEUwYXBMTXNhOERKd2hMeXBTUWdmQ0pFMERhdENGRWhpTHhYUHNMLXhWUHAtY2FDb3ZMUjJVMVhLREQ0bHFBNmVpS2h2VFVOTTNzZWZFZVJ0eGdWZGxNd0QwMGtuR2ZaVnRiMU9ZYVI1ZWVGVk0yMjBVV1EyRGQ2b1psM2F3aDFwWUZkdHRXLU5GWkFPMWdXaw?oc=5"
+    },
+    {
+      "category": "collecte fonds thematiques",
+      "id": "0fefc09e466c7eb6",
+      "label": "VanEck a collecté plus de 13 milliards de dollars depuis le début de l’année pour sa gamme d’ETF Ucits - L'Agefi",
+      "metadata": {
+        "published": "Thu, 15 Oct 2026 07:00:00 GMT",
+        "publisher": "L'Agefi"
+      },
+      "source": "news_rss",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVGQ0ODZtWGNnOE9WSUNzT0lCX2JJOU1KS0xBT3B4Ql9GZUFIX1h2MHA2X21DcjluS2pzTkN3cFc4aFVQVkdDdkgwMi1hVUJUVV9EZDVydF9HQjA2U3VKS3FfdXZYZXRUWV8tLXZ2TnZUZkIzUkVYMHVCNW9kOW5ZT0pOYjVQRm5RNjI5ODVSbi16bDd3QUJWVW15RDNfeU5sY0YxYm5ZUUU1M0cyZWlNTWp2TS1CSXhQTnVtWnFPMFYwZ0E?oc=5"
     },
     {
       "category": "flux ETF thematique",
@@ -201,17 +201,6 @@
     },
     {
       "category": "flux ETF thematique",
-      "id": "dbe3a1e1a384df41",
-      "label": "ETF : Les flux ne mentent pas - UBS",
-      "metadata": {
-        "published": "Mon, 03 Aug 2026 11:24:06 GMT",
-        "publisher": "UBS"
-      },
-      "source": "news_rss",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRnVqbTdKSm1pUnY2M2xmZWFjNDFqYVQwR0Q4elpSOHoyTUwzWC02RldCSm5KdDdBckZYSEZPeEhYS0doc1ZDTktoVENXTEh3Q1BGMW1jTVE5V0NzUVJFSE5MUWRoTkVoMWNIelQ5ZEJMQ2pDdUZrck9PUlI4VHk2OVJXakVBRG1UdU9pYU5NWWF5dVk4N1kzLWZtYnBObWQzQWdlZ2QxOC0zaWE5ck94Y2lrSTJGaGxt?oc=5"
-    },
-    {
-      "category": "flux ETF thematique",
       "id": "6772957e43610a72",
       "label": "Les flux ETF influencent-ils les marchés actions ? - L'Agefi",
       "metadata": {
@@ -220,6 +209,17 @@
       },
       "source": "news_rss",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZkdOODNZY1ZMbXc0U0hlMldMa3lsb0RULXpRUkpIUUdKWGN6dTByc2VJZWxtTkhKNy12SS03MGlWMVRfU1JwQnpNVzdPX0oxSFQzZ3RJaVAxYnZkOXI5dUFXNFE2dlJlSHMxQUNNbWlIbG5QRTAxc0x1Uy10VGtBSy1OMFhvSnJVbEd4YTJGSjZYQnpNU3VMU2lHOA?oc=5"
+    },
+    {
+      "category": "flux ETF thematique",
+      "id": "dbe3a1e1a384df41",
+      "label": "ETF : Les flux ne mentent pas - UBS",
+      "metadata": {
+        "published": "Mon, 03 Aug 2026 11:24:06 GMT",
+        "publisher": "UBS"
+      },
+      "source": "news_rss",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRnVqbTdKSm1pUnY2M2xmZWFjNDFqYVQwR0Q4elpSOHoyTUwzWC02RldCSm5KdDdBckZYSEZPeEhYS0doc1ZDTktoVENXTEh3Q1BGMW1jTVE5V0NzUVJFSE5MUWRoTkVoMWNIelQ5ZEJMQ2pDdUZrck9PUlI4VHk2OVJXakVBRG1UdU9pYU5NWWF5dVk4N1kzLWZtYnBObWQzQWdlZ2QxOC0zaWE5ck94Y2lrSTJGaGxt?oc=5"
     },
     {
       "category": "flux ETF thematique",
@@ -311,17 +311,6 @@
     },
     {
       "category": "palmares fonds thematiques",
-      "id": "f66d6ed4941e9dee",
-      "label": "Fonds défense – Bonne résistance et potentiel intact - News Asset Pro",
-      "metadata": {
-        "published": "Tue, 03 Nov 2026 08:00:00 GMT",
-        "publisher": "News Asset Pro"
-      },
-      "source": "news_rss",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaXNTdER2QTdNbnZLaDZ0VXZvOGVCQktleE5RQ3JsYWlubHdQQmE0OUNUYmFtaG15QU9aNk5YQ05qdm9pY1k4Mnc3bnVGZ1AtTnNWdGVqUFZhZk53WnNGa2ZoekVjT0t6Nk41dE5kWGlkaEJEQlZyMFdyUDBoVEhXaWtDemliLXZOSllRRnlCbHJGTVk?oc=5"
-    },
-    {
-      "category": "palmares fonds thematiques",
       "id": "3706475856568ec2",
       "label": "3 fonds pour investir dans le secteur de la défense - Morningstar",
       "metadata": {
@@ -352,6 +341,17 @@
       },
       "source": "news_rss",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYVVYVWpqdGZGS3M0YUx3LWFOUmZVdjU4Y3JFTjY2aHFtS1NmdGxnVUlhdUQwMjVJX3hiaDhQU0xaXzRyaUtkbkFqQmlHZng5cl81ZE1ES3pKZFRxWkxDSWJxaWRYQTBVd2F4bWkxdzdhSnI0OVhTdWVSMFBXZFhZSEZwaWIzM2tMMjFoLW9HbTRiTVFSSHlzbG9NWWEtUDhrTnFJay1GVUJHR09OYVFKM3hncjdwZEVrdU9yQ3VYUHZ0OG4wWVJOanAyZw?oc=5"
+    },
+    {
+      "category": "palmares fonds thematiques",
+      "id": "07ef7c7b63975106",
+      "label": "Fonds thématiques : La tech reste un moteur puissant de croissance et de souveraineté - Option Finance",
+      "metadata": {
+        "published": "Fri, 20 Feb 2026 08:00:00 GMT",
+        "publisher": "Option Finance"
+      },
+      "source": "news_rss",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMEkxWm8za3VnY2U5Z0w3TnZOX2NQRWFoblBqMEFvbEVDN1Ita3Z3ZVNERTRlRWxweEZldWZBMVJUS2REbzVFZk5WZUZDTjBtMWJsUThpTHY4UFlLelpGRFQya0dhZXVtc1J4aXZ1dEtjN0I2QVE0Mk1lMWVKTW04MnRVcjVmRUprc1psSjluWUlGYXhnaUxPaW1pTHUydDZyM1ppa3pVbExFTk5UdzFnNl9zR28xSThDQUpnd080WW1ZU3dtblg3SXJJRUlOT2JMblpRejMwNXdLSnM?oc=5"
     },
     {
       "category": "Amundi ETF flux marche",
@@ -410,14 +410,14 @@
     },
     {
       "category": "Amundi ETF flux marche",
-      "id": "b8078fe67a0f49cf",
-      "label": "Amundi : le marché des ETF UCITS porté par le dynamisme des actions durant l'été - Bourse Direct",
+      "id": "010dd59b593b4bd2",
+      "label": "Amundi lance ses trois premiers ETF actifs sur les marchés actions - Bourse Direct",
       "metadata": {
-        "published": "Thu, 10 Sep 2026 07:00:00 GMT",
+        "published": "Fri, 23 Oct 2026 07:00:00 GMT",
         "publisher": "Bourse Direct"
       },
       "source": "news_rss",
-      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPVVZubU5rcnd1MjQwaXQyY1d6VXUzSHZ4Mkp4M2doSGFBNkVSRXhJRkdBVkhRSFJVSFNjcFQ2MlZrNVhuR2k0dVRaUk9mcm5mSjNLTEtLTTUzSjZWdjdDd2pyS1RWbnVmTExPRzR2NGJpTlZtQ2U4dV9lSnhWSFpVY3J2QVlkN19tTWMzWDZ6V2JydS14SWV0ZkdOTmxHMXMwdFhSRXhINEs4YU5KZWVqRlRBbHRUal92eHU0cVpzY0FmMVNyT2l1cUZRbFEtLW50bGk1VXB1Wmk1V0ZuUUVybkNHNTUwQkVoMjg0VjJvdi1GVzJBTURMakNHZzd6UldvdFp3NUJjZVJjRWhTbDJKeFVfaEU4NGR1UlVUU1VDQnpMRWl5Z1ZfYTg4TGF3blE?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOWFU3b25UWHlLSkU2U21KNkpLcG1RLWZJb1FVbGZnZWdoVml0RWhtaUF6M2pfel9zdFVidV9ETXdtQ1Y3NV9TWkpiZktkamJxcGxPUjZiVHdVdy1WY0Nnc3dqNG5jYy1lQnl0M050aC00bTF2M3p6UVpVeC1VUlZBbkFtVGxTd3dFRFo0bUFDQTAzSFlXbHU0TTNRbHVKZlBZS2VpVzBybncwc1l1QTZUemlVM1FGRmN1RlFjdFA4eXdIY3lSRjE5TENRa1BVTGkwWGNnLW9oaktCN2Y2RjNQWEhxOUh4alhYMHhlbWluRnVEQWJDNjRvNWd5STU5MUh1Z0NDYzBOVnZwd0tIWDBQWTVhR3Qydw?oc=5"
     },
     {
       "category": "Amundi ETF flux marche",
@@ -451,17 +451,6 @@
       },
       "source": "news_rss",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbm1wWkY2VzZqdEwyTUtObDFWbUxEMG9PZm8wdzVxcERwRG9zODg0Q0pHZWNWbHp3S0VZMDgxOW9LVE5LZ200WDdDRUw1OTVhRTF3U2NlTmFta2kxbkpJU25QSzdiSW9pTUdWOV9YajdYUlJiZDc3dWRuaE1Ca1hqTHRJZGZMZkly?oc=5"
-    },
-    {
-      "category": "Morningstar collecte ETF Europe",
-      "id": "2f44034e1bd8d21a",
-      "label": "Les ETF actifs européens atteignent 78 milliards d’euros, avec des actifs qui ont presque triplé en deux ans - Morningstar",
-      "metadata": {
-        "published": "Wed, 18 Feb 2026 08:00:00 GMT",
-        "publisher": "Morningstar"
-      },
-      "source": "news_rss",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaFNBN3ZhWVNUY2VyVjNNRV9DN2Y4aWs1MG1YWGRqaGVmZlY4R29HcW5CdVpEeEtvOW81eXlWbmJjVGlKdHRWQjFoMHdxVllQTTNFVnpmN3ZlNEpuM200em5YdVpnaXlHMERmWU9NVVJRS1YzdS1nR21YbzhJUXB5dVJoMlVJcGhlNldvVEJQejFmNWVJYzRVb3FPNDV1cG5Mc2Z6MDlEbTBZempWLTJpM1dkcWdIWkw1ZTF1c1pNR1k2NUJaUzlWZWhmY19XT2RVNmNoR3N3OUVsZw?oc=5"
     },
     {
       "category": "Morningstar collecte ETF Europe",
@@ -528,6 +517,17 @@
       },
       "source": "news_rss",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdnBaWHo4Y3E3V2ZNTGhsSXMwZV95eVJWc2oxNno1VTNDNXpGVWRDYUF3ZGo5anExSDNDZmFDNldaTk14UmZaQTVxYVd2d0k1c1ZPT2RBMllyNjBzUWFiMm1xNm44V2w0Tnhkbkl4dGpaa3c3WkNhZXh3aFlWVnRqXzZ1OG5STFhGVG9DSHlmaUo3WGQ3ZndZY3NsLW1OejVDOVpwV3NFc0FfbVo2T0lmRVRDZHFSSVcwRFd4UEZ3MmFXZw?oc=5"
+    },
+    {
+      "category": "Morningstar collecte ETF Europe",
+      "id": "aa128eca48866f4e",
+      "label": "Placements : les jeunes Français de plus en plus friands d'ETF - Les Echos",
+      "metadata": {
+        "published": "Fri, 30 Jan 2026 08:00:00 GMT",
+        "publisher": "Les Echos"
+      },
+      "source": "news_rss",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZER0eTNSNHM0WXNzZ2JVM0RfREgwcWo3WDFGamhjU0dPeUxVTGo5ajI5Y0lrdmVSLWlNd3Q2ZEs2M0dQTC12eklYN1NZaTZfSmJCVlpCU3hRNXpocTJPQnBMWnFLSTNCUExjekM3VUZTT0lmT2d4ZmoyQlhNMXU1QnFfNXdEWFN2d1VnNzhRQUk4bU1lT1I1V3hUY0RIZF9CSURraGZsellIRmE0LUk5VWZFOHFzd3lQa3h0bFlJSkpZOVA5UzZMTGlVdXVHZw?oc=5"
     },
     {
       "category": "L'Agefi ETF thematique",
@@ -608,14 +608,14 @@
     },
     {
       "category": "L'Agefi ETF thematique",
-      "id": "6772957e43610a72",
-      "label": "Les flux ETF influencent-ils les marchés actions ? - L'Agefi",
+      "id": "63eae53c6a5071d3",
+      "label": "Amundi met en place deux ETF sur les puces mémoire et les centres de données - L'Agefi",
       "metadata": {
-        "published": "Thu, 22 Oct 2026 07:00:00 GMT",
+        "published": "Thu, 23 Jul 2026 07:00:00 GMT",
         "publisher": "L'Agefi"
       },
       "source": "news_rss",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZkdOODNZY1ZMbXc0U0hlMldMa3lsb0RULXpRUkpIUUdKWGN6dTByc2VJZWxtTkhKNy12SS03MGlWMVRfU1JwQnpNVzdPX0oxSFQzZ3RJaVAxYnZkOXI5dUFXNFE2dlJlSHMxQUNNbWlIbG5QRTAxc0x1Uy10VGtBSy1OMFhvSnJVbEd4YTJGSjZYQnpNU3VMU2lHOA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOM2d5ZDNXTzVGR3FVSTNLYkliQTQ4d3QydWlkaldxMWpOX3ZONjM4OE45VlhvRmVSQUZxcl9QTnh5ZUJYdzVfOEZnX0RSRXlnNmlYdzZBQ05LYmFpakVmbkR2M0V0d2ZNQWo0bUp0ekZyT1QwdVVtX0YwWHdNRGtib08yUllUYXZ3QlNHdVI5a0Fhd0tMbndRbkNsRkgxTWRxWmVn?oc=5"
     }
   ],
   "source": "news_rss"
