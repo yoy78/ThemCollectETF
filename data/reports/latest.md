@@ -1,19 +1,19 @@
-# Digest thematique - 2026-12-13
+# Digest thematique - 2026-12-15
 
 ## Signaux faibles (actualite)
-### rotation sectorielle ETF
-- [Devenir millionnaire avec ces actions IA (pas celles que tu crois) - Graphseo Bourse](https://news.google.com/rss/articles/CBMilgFBVV95cUxNdmxVYjltbDkyMExNTGhBWndBTFFIa1JUUUN6bjMxWEhWU2ZTX21ZbGZaZXQ0dFdtbFNKWGdXQ1l2SmgyUUZzVTczUHRMdjRXZEh0WlczNWJZWTFmOGpqX08xME5WczBfdlgyZ3hYT3FlSU90dGJGa3RuNWNXbHJQUmZkTlJ5UUNZNjVhNDc5b0xxWWhQTGc?oc=5)
-- [Six actions qui stimuleront la rotation boursière en 2026 - Morningstar](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRWI1RzZuR3k4TjhHVWRZblF1cUNHSHNZV2lqcDN6RU9aZVpPNWVXYzRrTXFmWDdHaDVlcFlNRkgyYXZNNWJrS3VWdlQ0OVNTZGlYMG9jSkh2MVM3bkFobTgydVZHR0tLRnNVdDBoWGlRdWhXS1htRHpLVVQwLWN2dXdRZk15U0kwbzhFVnFlMHFXTXhsN29SOUpYZmk0dVU?oc=5)
-
 ### collecte fonds thematiques
-- [ETF : L’IA aspire les milliards de Wall Street et la crypto change de wagon - Journal Du Coin](https://news.google.com/rss/articles/CBMie0FVX3lxTFBMRDU5X0llRVp1dWl1MHBtOER0UGhCZmF1eG9hRnU3al95TXVhUFdRWGxsV0tTRXdIcXR4Sm5OeHY0b0xmR29qaHp5bUQ4TTBlLWJOZ21UcEM2T0FGa21kY2ZfdmcwakZndjJFbFdWRW5aUm1MZVlwQ1pKNA?oc=5)
+- [Gestion d'actifs : VanEck s'impose parmi les champions de la collecte en Europe - Les Echos](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQ0JHVXNXNk1qSW9qaDlTRXpONTVUTGxhWDdnYWJLREdtUm1hRTZjdGtPUGJHcmJnS1poeXcyUk01ME9kbEUwYXBMTXNhOERKd2hMeXBTUWdmQ0pFMERhdENGRWhpTHhYUHNMLXhWUHAtY2FDb3ZMUjJVMVhLREQ0bHFBNmVpS2h2VFVOTTNzZWZFZVJ0eGdWZGxNd0QwMGtuR2ZaVnRiMU9ZYVI1ZWVGVk0yMjBVV1EyRGQ2b1psM2F3aDFwWUZkdHRXLU5GWkFPMWdXaw?oc=5)
 
 ### palmares fonds thematiques
-- [Introduction en bourse de SpaceX ; les ETF sur le thème de l’espace envahissent Wall Street - Yahoo Finance France](https://news.google.com/rss/articles/CBMilAFBVV95cUxNZjNIMW5JeDZfdUlMU2FMcko4T0x2WVpUQ1c4clhfbzhDUUt5cm1xR1FKSURYS2ZTcE94M1huaWVMdG8xdGJWR3dFQ25TYk9HZXlCZHU4ZnJOd0Z2dF94MnE4UHNhV1Z1WWFIdGpXTXh2YVQ4TVRTNHBVTDQ5WHVMdGI2SHVSVFhQb05xbk1XbnFWNG5S?oc=5)
+- [Palmarès 2025 : le top 10 des Fonds Actions Climat - Club Patrimoine](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKNkJWV1Q1QmMyeExrbzhkdmJNSXdfc2pVRU4zMDgwSkp3NnZiSm1WR3pwRkh3Y0pLY1JldXVJM3oxOEQtNVVadTM0aHAzRHVRMG53aXNYd2otVFcweHZ6VXZGb0I?oc=5)
 
 ### Amundi ETF flux marche
-- [Amundi élargit sa gamme d’ETF actifs - allnews.ch](https://news.google.com/rss/articles/CBMikwFBVV95cUxOb3hrcEZ5RFB0MmVGdzE5SWdaa2VLaERqcFNGUmpiZHdORjJvT1pSTmlJVnZtNFhKRl9HZHRlVFgtclRvNVpIYkk3QkF1VTd5Z2JHQlNMcHJlRmlaakRGTWdTdV9yVWVzSzA3SHhORVJZV290bzUzUDRFZjRYR1dobXVRbi1rV29zdDVFYWFoYjB2TUk?oc=5)
-- [Amundi : le marché des ETF UCITS porté par le dynamisme des actions durant l'été - Zonebourse](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNUdycUxUWkZTRXdOOG5JWmF4N3o3ZWdjWTdSTW1RTERFVll6SUtzY21odHI1dmRlcTJDYUU1T21PSjlkZE5UR1AxUEFNbXU0cTlic2IwRjlGdmh3YWctX28xZFJLZGloSFE1NGhXcGphSUFIUnB1WE8tRnJSUFZmVG9KQjR3Z0MxNk1hVDVQaW9RT01idTY2eGFVT1pBbGJlOF9TT0FzdmZROXVad0UwTlhJYlNMU3hkYVcwR3FWektVd1RGeFhuc2YzY1lmQWp2SWJuS3JR?oc=5)
+- [Collecte record pour les ETF européens en novembre (Amundi) - Zonebourse](https://news.google.com/rss/articles/CBMiugFBVV95cUxNSHVuLWFqVnkyT000bmJSY214U2poWjAtak5aU2hfOHMtX0l2dktoVzdwVzNBRVVRMUhQSlBIMEU4dXdWQ0lfUGVnbm94T3c1RnVUdzFmLWFsV2VSNnFvdFFSSkdSY1AtVkc4TkNPa3ExaDVPeUI2TzFQX0huTm9QNjl4a2IxMEdqNnBYM0xUS3luWTRLLVJxcGRZdzJMOEFiRkxyTHdOTmRXSHQ1X2twNmFCT3FwSUh1dVE?oc=5)
+- [Les ETF européens pulvérisent deux records en juillet - L'Agefi](https://news.google.com/rss/articles/CBMihAFBVV95cUxOSUFVX19GTVNZaHlFM3BBNDRwWG9ER2Zzb0pOVll6Yzgta2NjdTFvaEkxUzVieGM1VlFWTFVmVWpEZ29fZ2s1czQxQUQwcnN2WDJmNVVWRDU1ekpBbjVGeXlWdkk0aEZ1VkZiaXFNWnVWVXRUendWRHYxUHhqSHVWN3VLbkw?oc=5)
+- [Prix et graphique de l'ETF GPEA — EURONEXT:GPEA - TradingView](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBCbFNtak0zbGtrelE2S0h1WVJsRWZ5bUtYLThwcXNVQVBpa1NSZUpxVW82MmVVT2VnY2pMQTdGS0FrRG5qOU9wUE4xUkU5TVpwX3lKblV0cUpRVC0zc0E?oc=5)
+- [Bourse en ligne - investir en bourse - Easybourse](https://news.google.com/rss/articles/CBMirAFBVV95cUxQeWZkLWt1VWlabm13N0xYbWVFNmJJd0Nrdm1LX0VoUFBnNVVoazJvVUpuQWtmNURaamN6NVVVMTgxeGJSNmNRMF9MTkQxYUlqRXhDdndLVFRvOHNmX0xVVEVPR3dDUlBGbHBjRXRJVTFjZnBnV0NLV2RhbTBoeTNnaWJvREVfbURJZXNWVHZ6dl9kZG4tSVBILXIxY25mVmg4Qm9LOGtBdXlwOWM0?oc=5)
+- [L’impressionnante percée des ETF actifs devrait se poursuivre en 2027 - allnews.ch](https://news.google.com/rss/articles/CBMirwFBVV95cUxPS25vQTBsODgwSVEyQkFWUldWSmVQRVp6OU90Q2lqNHZEUFdmNjdzazdKN2VZZlktaktPWmJVZHV3cm1HZVBCSmNfX3VTRVBGd052NlMzVDNFMmxyYzNMM1FIOGNGdlJJRWhPTVRyS0E0M1RRbTh4d2luQ2laUFZZVE1hOV9TTjZsaUZhSjlJODU3Qk8wMkRZM1lfN2w4M2pQZy1TSGRQTVlqUFJLMEo0?oc=5)
+- [Amundi, une année record pour sa franchise ETF en 2025 - Bourse Direct](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQRDlMemhOdU0tTnUyYVZhZTRza0tJQmlWRnFBSWlzdzlqWU1YbG50a0k1TkdPVFVYZzNpVzl4LVRUM1dOeVl1VEdYV3lKV1poRUNidC04YTY4NGZseHFVV185T3VtckxrNGhuRWcyQUltbmo0OUd2N1Bub1lTZFktWjlJck5BV1VUMGJsRFg2cGNEeXBFREF0ejlYYm5KN01sVlVCN3VLeUE5dUpadkNsLW5lTXFCNnljOXkteEhPTUJjb0RaeFEySkt1cTd0UUhfdmRJako4S2NTc1V0NVp3V1NubFdfN2hSRDJQbmh2WFlrd3RTVk9CRTdR?oc=5)
 
 ### Morningstar collecte ETF Europe
-- [VanEck: l’ETF axé sur les actions versant des dividendes franchit le cap des 10 milliards d’euros - allnews.ch](https://news.google.com/rss/articles/CBMiywFBVV95cUxNNmVfeDBxaVhYR28ydU5qQkEtS1pnVjE0NVJkcF9GOHlRdTZ2UjB4Nm1qQnBlWGhSTFdXT1dBR2VEd3hoamxvOXpjYklRZzlGX2lncVNvM1dkS1hCZlNFZ19WYkRveEZ4QXYwX2JuSGlPTDdhVFdvLXdEUU42S0FXS21JcllKYjFHWks5Yk1ybWtfbG9kWDdCWDR6a3lwRTBFT1psZ1htRGlEWU50MzYzbW5SY3l1SVRST01MSkRQTGdhQkpyOGpUV1hlUQ?oc=5)
+- [Nouveau record de collecte mensuelle pour les ETF européens - Boursier.com](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa2hrblhJVU80bkJlazJzVXlJM3poRFFjYmpxVFNnMUh3dzBKS25oMWVfcWtlQ2dLU0NKWTNVUmNFWHRNbWFwOWMtWGw3UE1NUVFHTjdVenJjQzhpdllvRkxJRG40c3J2VnVoT3RhTDZwZnBJeGxDcndGMzB6ZC1TWTdjZzlJbExyRUVqZmN3MWlkZlFWaWduSmhYYVNTV1NxY25FRVB3c18yR3dpbDNVNUZOUmZUenhMSGFxMDJCOXhoQQ?oc=5)
