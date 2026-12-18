@@ -1,19 +1,18 @@
-# Digest thematique - 2026-12-17
+# Digest thematique - 2026-12-18
+
+## Avertissements
+- **news_rss** (Amundi ETF flux marche): Erreur de collecte pour 'Amundi ETF flux marche': HTTP Error 429: Too Many Requests
 
 ## Signaux faibles (actualite)
-### rotation sectorielle ETF
-- [Six actions qui stimuleront la rotation boursière en 2026 - Morningstar](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRWI1RzZuR3k4TjhHVWRZblF1cUNHSHNZV2lqcDN6RU9aZVpPNWVXYzRrTXFmWDdHaDVlcFlNRkgyYXZNNWJrS3VWdlQ0OVNTZGlYMG9jSkh2MVM3bkFobTgydVZHR0tLRnNVdDBoWGlRdWhXS1htRHpLVVQwLWN2dXdRZk15U0kwbzhFVnFlMHFXTXhsN29SOUpYZmk0dVU?oc=5)
+### collecte fonds thematiques
+- [Pictet AM renoue avec la collecte sur le marché français - L'Agefi](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZnRadVJpZ05VekZGa1lVZ0ZxZ0dRZmZpLUhOVmZCOGIwOTdkNFdwU2ZST1FpeDhEMjVWdmFHcmc0Tjl3T0ZnYnh3a0xNTGI4SFNkal8zN0gwbURCWlVtcFBJWXNEcG9wUk5TT3JoWEt3QjAxeENhNHpCVy1RVGFka3ZzZU0wbU9pazczUF9CalpJRzBIQ05jTXNrN0lYMi1aZ29iUVFRdXY?oc=5)
+
+### flux ETF thematique
+- [Amundi renforce son offre d’ETF thématiques - allnews.ch](https://news.google.com/rss/articles/CBMinAFBVV95cUxQYkJaRF9La2VHVE1wZEZnWm4xbDlXRnE3Yk5kRVhJcTl5NUppODVIME1KZzJiLWItZC1MYkc2YklwSlpoOFpTTWRkMDJPZ0E4X2diTFdVQ0lnYkpyMXlvZHl4aEViSDVVaktDTHVaZW16VWFSY3BONkxTbnE5UE45UlNOQnotTERhTFJVb0FUV2x6R24tcXY0UGNxeVU?oc=5)
 
 ### palmares fonds thematiques
-- [Palmarès 2025 : le top 10 des Fonds Actions Climat - Club Patrimoine](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKNkJWV1Q1QmMyeExrbzhkdmJNSXdfc2pVRU4zMDgwSkp3NnZiSm1WR3pwRkh3Y0pLY1JldXVJM3oxOEQtNVVadTM0aHAzRHVRMG53aXNYd2otVFcweHZ6VXZGb0I?oc=5)
-
-### Amundi ETF flux marche
-- [Prix et graphique de l'ETF DEFS — EURONEXT:DEFS - TradingView](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XSEhUVTVyTDFBeDJUZ1pHMHVYSTZ5QzdPdWh1UXNxc0s1VkhoREk3Nk9pRkFGRTZoc0gzR3RBYVRfZng1Y2tQVE56TTBJeDR5U0F3aUthZktpdWNCUnc?oc=5)
-- [Flux ETF au 3e trimestre : engouement pour l'or et arbitrage prudent sur le marché obligataire - Boursorama](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZmg2N0txVy1NYmtQWkZSTmpkTlJEWDIxeTJsTDIxcllBUzF2Yk5Lb0xMZXp2Mndid3BtYUJhdGNhZl9JXzRIZ3hOQjRGUFB4TndtaHhTYWIzQXVZSDhoMnpoM1JiQWZySXlYMU9lZTFaQ3VYQmJTWjIzZG5CT0ZESEFlOFU1dTV0REtHdUxLREhFaDRSNDgtT2xVN2ZpU2E0QkVCU2lteEg0WGx4aDI5OGZHVVdVSlhoRzdQYnNaZlh4a1pFVHFfTUxseEktdFQ3SEt0LWFCTHJUeUhUQm8xM0c3cXh6SlRoWnlYS29ialo2eFpKWG9PdTFKM3BnRHfSAYQCQVVfeXFMUFI3U3JuM1hyMkVnYW5ENV80MTVYeWlqbVVQUUp5ZldGLUJ2RmhPUFlYRzBCYmNsTzlCaENIRzJ3ZzUzOVNWbksxb1FzNmFvWW9zdElaWmN6c280SnE2a2MyUUZPZkRNU3k4cm5INUtMRDNCLTdrdFV5bkZTS3phNk52TDc4SXppWk1nU3pDQ0ROLTlCa1BoQVpRdExFME1Gb01EWkFMZlBxSEdrd3ZPcWpnLVVYY2JId2MwS08zVXdfYWE1c1p6YjZmYUs3TGtLWVd0VUtNS3RhTFdYbG5hM2VGVG03UkpLbXVDbU5Ya0o1UDZOSmZBWEllVHp4WkxMSGRMN2Q?oc=5)
+- [Quel ETF IA acheter en 2026 ? Notre sélection des meilleurs fonds - Cryptoast](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1hX2FTZ0plMmFUY0h1Vnh6ajNiWXN5ZE91X3k1WWlJQlpxRWlHZGpKWEdIWHhHR2dyaFZZRUNMZllPcXhlRlA1clF2VFhDbjhkRXFB?oc=5)
 
 ### Morningstar collecte ETF Europe
-- [Les meilleurs ETF à dividendes à considérer en 2027 - Morningstar](https://news.google.com/rss/articles/CBMijAFBVV95cUxORER5Vzd1bnFHR3Y5Unl4djJQTGllQnJ5YWtmZ0RXcjBqc1dvcmJiNm1zTWFaRE9sSV9CSF93TmIyWl85Q0lZcFItUm5zRW1QX1RhRFpLYlRGc1pOdXpLNldSaWVmcVF2MldUdW1MS3NrbXlhZW1KLTBaWXlLODJHVXJ6Y0w1eXVFNFhjdg?oc=5)
-- [Les ETF actifs démarrent l’année 2026 en force - Morningstar](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbm1wWkY2VzZqdEwyTUtObDFWbUxEMG9PZm8wdzVxcERwRG9zODg0Q0pHZWNWbHp3S0VZMDgxOW9LVE5LZ200WDdDRUw1OTVhRTF3U2NlTmFta2kxbkpJU25QSzdiSW9pTUdWOV9YajdYUlJiZDc3dWRuaE1Ca1hqTHRJZGZMZkly?oc=5)
-
-### L'Agefi ETF thematique
-- [BlackRock dévoile un ETF actif pour exploiter les rotations thématiques des marchés - L'Agefi](https://news.google.com/rss/articles/CBMirAFBVV95cUxOZFcxWGVMcFB5RE8xYVBLa3pBNjlTczhiUHRxb0gyNkh0WkhRWmpYaDlVRjZTc2RfT01BUUNJUE1ZZnp4QWRVOUJQSll5bHBvMjFkeUxvQlNjWVZzNTdpeTB5MU9wXzNaaWU2TmF4dHZjXzY0bExGX0RaOTV2a2d6dGZwTmNSQTVlLVdkYzRpM0NjQTlmNEYzWVZOLUF1TnB2S1prVklZT0RoOXVW?oc=5)
+- [Nouveau record de collecte mensuelle pour les ETF européens - Boursier.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRk5jbjl0ZHo1LWZ3SzZKT2Q4dVhDWTIzZ2JhVHdYU01XY1pkd3VlamFfLWY1S2FKV2FXMmJBR1NfV1lfVTRGa0hwbTFYbU1MSGRQdUpKY3JVcVNrZkdDSlJYVlBzeXFCaFhNY2VPLW5Hd0VERE5aMEdwQ1JIbGp5WjMyRDBxbGFXeG11V0dhbWRHbEFHRThqSXdNbENfT3dYRzk3ZEYzZEVvVDVHYS05bE5Zbl91Uy1VT2FUUGFnYUQ?oc=5)
+- [Les ETF actifs européens atteignent 78 milliards d’euros, avec des actifs qui ont presque triplé en deux ans - Morningstar](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaFNBN3ZhWVNUY2VyVjNNRV9DN2Y4aWs1MG1YWGRqaGVmZlY4R29HcW5CdVpEeEtvOW81eXlWbmJjVGlKdHRWQjFoMHdxVllQTTNFVnpmN3ZlNEpuM200em5YdVpnaXlHMERmWU9NVVJRS1YzdS1nR21YbzhJUXB5dVJoMlVJcGhlNldvVEJQejFmNWVJYzRVb3FPNDV1cG5Mc2Z6MDlEbTBZempWLTJpM1dkcWdIWkw1ZTF1c1pNR1k2NUJaUzlWZWhmY19XT2RVNmNoR3N3OUVsZw?oc=5)
