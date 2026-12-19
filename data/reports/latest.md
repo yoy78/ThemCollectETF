@@ -1,18 +1,21 @@
-# Digest thematique - 2026-12-18
-
-## Avertissements
-- **news_rss** (Amundi ETF flux marche): Erreur de collecte pour 'Amundi ETF flux marche': HTTP Error 429: Too Many Requests
+# Digest thematique - 2026-12-19
 
 ## Signaux faibles (actualite)
-### collecte fonds thematiques
-- [Pictet AM renoue avec la collecte sur le marché français - L'Agefi](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZnRadVJpZ05VekZGa1lVZ0ZxZ0dRZmZpLUhOVmZCOGIwOTdkNFdwU2ZST1FpeDhEMjVWdmFHcmc0Tjl3T0ZnYnh3a0xNTGI4SFNkal8zN0gwbURCWlVtcFBJWXNEcG9wUk5TT3JoWEt3QjAxeENhNHpCVy1RVGFka3ZzZU0wbU9pazczUF9CalpJRzBIQ05jTXNrN0lYMi1aZ29iUVFRdXY?oc=5)
-
-### flux ETF thematique
-- [Amundi renforce son offre d’ETF thématiques - allnews.ch](https://news.google.com/rss/articles/CBMinAFBVV95cUxQYkJaRF9La2VHVE1wZEZnWm4xbDlXRnE3Yk5kRVhJcTl5NUppODVIME1KZzJiLWItZC1MYkc2YklwSlpoOFpTTWRkMDJPZ0E4X2diTFdVQ0lnYkpyMXlvZHl4aEViSDVVaktDTHVaZW16VWFSY3BONkxTbnE5UE45UlNOQnotTERhTFJVb0FUV2x6R24tcXY0UGNxeVU?oc=5)
+### rotation sectorielle ETF
+- [Six actions qui stimuleront la rotation boursière en 2026 - Morningstar](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRWI1RzZuR3k4TjhHVWRZblF1cUNHSHNZV2lqcDN6RU9aZVpPNWVXYzRrTXFmWDdHaDVlcFlNRkgyYXZNNWJrS3VWdlQ0OVNTZGlYMG9jSkh2MVM3bkFobTgydVZHR0tLRnNVdDBoWGlRdWhXS1htRHpLVVQwLWN2dXdRZk15U0kwbzhFVnFlMHFXTXhsN29SOUpYZmk0dVU?oc=5)
 
 ### palmares fonds thematiques
-- [Quel ETF IA acheter en 2026 ? Notre sélection des meilleurs fonds - Cryptoast](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1hX2FTZ0plMmFUY0h1Vnh6ajNiWXN5ZE91X3k1WWlJQlpxRWlHZGpKWEdIWHhHR2dyaFZZRUNMZllPcXhlRlA1clF2VFhDbjhkRXFB?oc=5)
+- [Introduction en bourse de SpaceX ; les ETF sur le thème de l’espace envahissent Wall Street - Yahoo Finance France](https://news.google.com/rss/articles/CBMilAFBVV95cUxNZjNIMW5JeDZfdUlMU2FMcko4T0x2WVpUQ1c4clhfbzhDUUt5cm1xR1FKSURYS2ZTcE94M1huaWVMdG8xdGJWR3dFQ25TYk9HZXlCZHU4ZnJOd0Z2dF94MnE4UHNhV1Z1WWFIdGpXTXh2YVQ4TVRTNHBVTDQ5WHVMdGI2SHVSVFhQb05xbk1XbnFWNG5S?oc=5)
+
+### Amundi ETF flux marche
+- [Collecte record pour les ETF européens en novembre (Amundi) - Option Finance](https://news.google.com/rss/articles/CBMiywFBVV95cUxQcmlaTTJyeW8tV05MeXJFR0xfTk95aGVzWDd4dHVXSFlPeEdhOW9BYllPZDhOWHVkSWJ6WUE5bWljdEVONGdhRDlrSmtDeHNGUG8tQ1BGOUdYVnZ0Z0YtVlhoc3V0aTIzWGJCZkxfcTlzSGxldkRmMTBGRjlXUi1pb0liVFpIYjAxSy1TQjh2bGc1dUpCZXNtZkx3WXdUUHZBZEpWZi1pS3NSMVdLYWZDV0Y2V0lfVkU0bEpGMno4enVwU3FyNXNVSS1vRQ?oc=5)
+- [Rebond du marché des ETF en juin – Analyse des flux par Amundi - allnews.ch](https://news.google.com/rss/articles/CBMitgFBVV95cUxObHFPdl9BTFRCNm51YWhGRndiQXoxUUN0ZjdLZEVqSDhkUVgyRm9SRzctQ25FNjUwS0FPQkpUWml3TzRadWNzQlltdDk3MXFlUS1IXzlBZGZ0TDktQWRZUjJRWGloVTdnV0tCRXROOE56WC16U1hBX3FFNkxUQW9wQktZSnpub1Qxb3RRcHA4MC1nSk14TThrZGVzQ2lwc3dYT2Y3ZHU3UXhXNWtCMUU3LVFyTnRFZw?oc=5)
+- [UFLT Profil ETF: Dividendes, Rendements (DUS:UFLT) - TradingView](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBrazVWUWYwRUZZQ1F0X0IwdDhwdVppZkcwYzEzSjM4V1dONFplNHpaMzBOdGFkOTF1LVF3Vlh2VVRVUWx5S0FIMkpuU2htV3B1QU05SjZ4ellBdWJoNE9RRFBB?oc=5)
+- [Bourse : comment les investisseurs en ETF ajustent leur stratégie avec la guerre au Moyen-Orient - Les Echos](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWUFiOGRyak9wOHUxU0xXT3lRcF9uY19uNy1lUHFPMHhmS1QwRmM2VUx6STZVeVQyVWdlV2FSSlRsOXVIVUtyQ1RRdTdmMFh1eFk1MnZYR0dVc25QRldQRzRudUl5SXZ5Vlg4UkRFcWl3TDM2UmVVM0ozNzY4NmhiZFdPVjYyTmtOcWEzWFJpTko4aUNXUXFNY2xuTk53RVllQ0RRY2JRUEZ5NUZXak9ya3pDTEQ0YjZGdU8yLTFHSDI3RTdlQkxqc04zT29WZFZ4Yk00UnpkSGE2YnNEZkMzTg?oc=5)
+- [Troisième trimestre record pour les ETF et forte demande de diversification – Analyse des flux par Amundi - allnews.ch](https://news.google.com/rss/articles/CBMiygFBVV95cUxPNFgtd29TLTM3NFRnd1RmamJrVjUxV3FIYXllZG5hT18yTkVmOGpRYldURDYxWjhWaXBIZDl4OENXOFgyaDhCaDNFb3BjZ0RYTHZHdnVrQlEwWTB4VGdLR3E2V3JRTVhkY3hFQUZmdDF2dWpvUWM5dDZGRG43NURMM2V4WmR1TFAybEZ2T1ozNjQ3MEJhMThXeC1kUFBwTDFicl9qN2RjU1dzSnliTy0xbVNLQ0tVSGxWMWc5d3hNOVFRaHhyZVRCWnlB?oc=5)
+- [Bourse en ligne - investir en bourse - Easybourse](https://news.google.com/rss/articles/CBMirAFBVV95cUxQeWZkLWt1VWlabm13N0xYbWVFNmJJd0Nrdm1LX0VoUFBnNVVoazJvVUpuQWtmNURaamN6NVVVMTgxeGJSNmNRMF9MTkQxYUlqRXhDdndLVFRvOHNmX0xVVEVPR3dDUlBGbHBjRXRJVTFjZnBnV0NLV2RhbTBoeTNnaWJvREVfbURJZXNWVHZ6dl9kZG4tSVBILXIxY25mVmg4Qm9LOGtBdXlwOWM0?oc=5)
+- [UFLT Profil ETF: Dividendes, Rendements (FWB:UFLT) - TradingView](https://news.google.com/rss/articles/CBMiYkFVX3lxTFByeUx4alVBbm9MUU9EMEZCTDBKa3AtYXQ0WkpKQUYyZEFheDQ2QTh5a2x6bHozWGZHNkgyZ3ZWVEo4b3hVcFg4R2xZOW1pV3V6ZDRueDAxdWVXbFFCbkZ0WnpR?oc=5)
 
 ### Morningstar collecte ETF Europe
-- [Nouveau record de collecte mensuelle pour les ETF européens - Boursier.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRk5jbjl0ZHo1LWZ3SzZKT2Q4dVhDWTIzZ2JhVHdYU01XY1pkd3VlamFfLWY1S2FKV2FXMmJBR1NfV1lfVTRGa0hwbTFYbU1MSGRQdUpKY3JVcVNrZkdDSlJYVlBzeXFCaFhNY2VPLW5Hd0VERE5aMEdwQ1JIbGp5WjMyRDBxbGFXeG11V0dhbWRHbEFHRThqSXdNbENfT3dYRzk3ZEYzZEVvVDVHYS05bE5Zbl91Uy1VT2FUUGFnYUQ?oc=5)
-- [Les ETF actifs européens atteignent 78 milliards d’euros, avec des actifs qui ont presque triplé en deux ans - Morningstar](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaFNBN3ZhWVNUY2VyVjNNRV9DN2Y4aWs1MG1YWGRqaGVmZlY4R29HcW5CdVpEeEtvOW81eXlWbmJjVGlKdHRWQjFoMHdxVllQTTNFVnpmN3ZlNEpuM200em5YdVpnaXlHMERmWU9NVVJRS1YzdS1nR21YbzhJUXB5dVJoMlVJcGhlNldvVEJQejFmNWVJYzRVb3FPNDV1cG5Mc2Z6MDlEbTBZempWLTJpM1dkcWdIWkw1ZTF1c1pNR1k2NUJaUzlWZWhmY19XT2RVNmNoR3N3OUVsZw?oc=5)
+- [Nouveau record de collecte mensuelle pour les ETF européens - Boursier.com](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa2hrblhJVU80bkJlazJzVXlJM3poRFFjYmpxVFNnMUh3dzBKS25oMWVfcWtlQ2dLU0NKWTNVUmNFWHRNbWFwOWMtWGw3UE1NUVFHTjdVenJjQzhpdllvRkxJRG40c3J2VnVoT3RhTDZwZnBJeGxDcndGMzB6ZC1TWTdjZzlJbExyRUVqZmN3MWlkZlFWaWduSmhYYVNTV1NxY25FRVB3c18yR3dpbDNVNUZOUmZUenhMSGFxMDJCOXhoQQ?oc=5)
+- [En mars, les ETF européens se prennent les pieds dans le tapis - L'Agefi](https://news.google.com/rss/articles/CBMijwFBVV95cUxNSFc5TUlobTRWMXN6TF9sOHRGU2tDb1hpN3FQVWs4R0F3enJUREExdlBVTi13TS13NmtjTndjd3Z6VVkzV1hWRVhJZE5MdE9Zd2xUVC1CX1JKSk1FdXlrYXhQbzlSMDd1SHNRZFk5clhZZ0hSMU1sUzhOZURGMmhtZ1RaaS1MSHQ2a2NqUGZ6MA?oc=5)
