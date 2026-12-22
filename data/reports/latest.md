@@ -1,20 +1,18 @@
-# Digest thematique - 2026-12-21
+# Digest thematique - 2026-12-22
 
 ## Signaux faibles (actualite)
-### rotation sectorielle ETF
-- [En portefeuille : Bourse, les opportunités de la rotation sectorielle - 15/12 - BFM](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPTDhEbks0all4eWFiOTNwNXBKTWI5WV9yMTNJRTREYjVNeW1rQ3Y4MVhPN1U4TjVxMi1iVmNHQW53bUJDTnZEdFVNYXI2RlBmUThCZlpYNjJGRTFGYlBqTGxvdDQ2bC1CU0JicTF0cEgyQXI3MWlfMzJudWk1cjlFUlozS0lJNDkteElJOEU5R25BMk03cTRaeGJrMXI5M1g0WHUwMVVJZzV0aU1Sb0lkZzZkMmJwT3VjVWExcnNCOUp3V3JCVkZVaXc0LXMyaTNvWnU3S1MzeXJRdFlRby1vb2dmVTBaOEtPSmtzU2ZnVmJFYTlUc05kcVRMVQ?oc=5)
-- [VIDEO - Comment profiter des rotations sectorielles en Bourse ? - Les Echos](https://news.google.com/rss/articles/CBMiywFBVV95cUxPMWFoeEw3aTdsS1BVMzdkeWE2YW5sNUQ1cmlZRXhjV0U0QzFnRDJqSlFVV09HTWlSTlYtbTNYMTRKVTRTUmtDZHo3TzBVcXFlckhVQzJrbWFVMDloZ084aEJ1djBtcGdKMVl4RUt0U0FnX1NMQ1BBZjVFSnpZMjBVeGlWX0JCQjdRb2JRSmJGdlh5TWRCQWtrRlhLT2xfdjVkSnIzWUhFb05IWGZwY2RWd2c5UVZIQU1PZWJpZWI5XzhZbFkyeExwUXc5UQ?oc=5)
-
 ### collecte fonds thematiques
-- [VanEck a collecté plus de 13 milliards de dollars depuis le début de l’année pour sa gamme d’ETF Ucits - L'Agefi](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVGQ0ODZtWGNnOE9WSUNzT0lCX2JJOU1KS0xBT3B4Ql9GZUFIX1h2MHA2X21DcjluS2pzTkN3cFc4aFVQVkdDdkgwMi1hVUJUVV9EZDVydF9HQjA2U3VKS3FfdXZYZXRUWV8tLXZ2TnZUZkIzUkVYMHVCNW9kOW5ZT0pOYjVQRm5RNjI5ODVSbi16bDd3QUJWVW15RDNfeU5sY0YxYm5ZUUU1M0cyZWlNTWp2TS1CSXhQTnVtWnFPMFYwZ0E?oc=5)
+- [Collecte de dons : comment l’IA devient un levier stratégique pour les associations - Carenews](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbmZRWVNrd1V0V1B6c3Jtd0ZPUko5WVlnMy1oV2h4OG9UTDVzZU9JOURGWUhic2o5VkNXeVlCYmE3Rnl1cVh3U25kN1JxOURLRjB3MEdJcENkRVJ0Rk5NNVlTMmlaaUJua25SeGhqRzFLMEpLcGFvcWMxQXpNWExJM0hTWEhPcGl6cmtkbDlKbG94dzV4WmE2aHZ6ckJXaW04U0RlaGZIUk5GS2hqVVB5OW1WdV9fRHZDY09n?oc=5)
+- [Les fonds thématiques sur l’IA sont de nouveau populaires - Morningstar](https://news.google.com/rss/articles/CBMinAFBVV95cUxPMmE1UEhNejRZbk9QYU5XQ1BtejFodWdSeFBkbmZVNmlLa3RweWh0cFNWaG5POW82RnJZNFVoZTBDa0FFLWVsSkxFTFVqeUFZSVZPdnl2Q2c5WFJtV2RidWVDZnNKU0RBdERQajFYd3ZqalVfcW9nQk9tQV9GVVV0alR0WUZ6TUlMY0tRQ05WSE9wbndURms0ZHFoenk?oc=5)
+
+### flux ETF thematique
+- [« Les Français font désormais la distinction entre épargner et investir » : BlackRock fait le point sur le phénomène ETF - Les Echos](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNOHlKWjBvcjRQTEc5a3JRZkwtbDhyd3lmSzYwejlBcGxLX3lpbEtiRjA2ckNfZENxZnhjc0RESXR6ZFpzQWhpQUxCMXFYd3dVSHZxV1JkUGlsWXhIbnlScUxUaHBOUWE2Rl9XcjNOYW9JRWM4d2pBT2VPdTVFWmtZbk5WQWYxUHN5WWhZdENJMkJoZ0h6M3Mydy12R2VJdHhoU1hrV25pVHlVZjNlZHRTWVJLQ1pBbnFwdEE0QzBVTHROQ0hmZUlhUkZDbVEyaWsyb2VqX3BQai1xX3JoalB0U0ZsdlFRY3VRanF1NzBRamVNM3hqaldZX2xKYw?oc=5)
 
 ### palmares fonds thematiques
-- [Fonds thématiques : La tech reste un moteur puissant de croissance et de souveraineté - Option Finance](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMEkxWm8za3VnY2U5Z0w3TnZOX2NQRWFoblBqMEFvbEVDN1Ita3Z3ZVNERTRlRWxweEZldWZBMVJUS2REbzVFZk5WZUZDTjBtMWJsUThpTHY4UFlLelpGRFQya0dhZXVtc1J4aXZ1dEtjN0I2QVE0Mk1lMWVKTW04MnRVcjVmRUprc1psSjluWUlGYXhnaUxPaW1pTHUydDZyM1ppa3pVbExFTk5UdzFnNl9zR28xSThDQUpnd080WW1ZU3dtblg3SXJJRUlOT2JMblpRejMwNXdLSnM?oc=5)
-- [Introduction en bourse de SpaceX ; les ETF sur le thème de l’espace envahissent Wall Street - Yahoo Finance France](https://news.google.com/rss/articles/CBMilAFBVV95cUxNZjNIMW5JeDZfdUlMU2FMcko4T0x2WVpUQ1c4clhfbzhDUUt5cm1xR1FKSURYS2ZTcE94M1huaWVMdG8xdGJWR3dFQ25TYk9HZXlCZHU4ZnJOd0Z2dF94MnE4UHNhV1Z1WWFIdGpXTXh2YVQ4TVRTNHBVTDQ5WHVMdGI2SHVSVFhQb05xbk1XbnFWNG5S?oc=5)
+- [Découvrez les ETF qui ont réalisé des performances exceptionnelles en 2026, répertoriés dans trois grandes familles : les thématiques, les géographiques et les obligataires - Investir Les Echos](https://news.google.com/rss/articles/CBMi2AJBVV95cUxOUHV4MDRVMjVDSEZ5aXJVMXkzTThIZ2F2aTJrSnRycUFGbVUwR2JMRXQ0THl0SWZLMlRnT0M0WjJDX3pheUpGSnF3X0R6VjFDSTJSZkU2NjA1YmVSZlFfMWhMb2FfQl9ZWTJQWDVET3ZjdjVoSFlteFFVQ1lVM2ppTzJXTlljTTdiWlp4TnVBNWFVcnhid0JiZm83SHJzX0JJWjZGSHZQMl8wX05ZOTlPZUtScU8tVkFWNmpMaWhUX3hsUEdybks3QjR1Q29xQnlBanhoZENmcU1oM2JrQzNJQXJlZ1RIVjJCUk05QXFzT3BtNXd3dDk2cmI0WTVGc3BvMUxlTTdISkYteHJOZ3Ruanl4VEsyaXZGR3l6ZUF6TjhJMUJiazREX0ZMdXZfNGpYenpSQmhMWWlQbkJoUUlHeTR0VGJJYllQM1pubFZHM2dldXZIWWNuUw?oc=5)
+
+### Amundi ETF flux marche
+- [UFLT Profil ETF: Dividendes, Rendements (XETR:UFLT) - TradingView](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Temw0SU9LNWlueU5yRXRxS3BtOUtSMjFndnU0azZzaDdjUk03LVRpaHVqbTRpaUJnTEhWREdXM1NMRnZVVERrMXlOd3ZPOWVsckdKcXhiYnF2MzY0ZUM3NEtRQQ?oc=5)
 
 ### Morningstar collecte ETF Europe
-- [Les 3 meilleurs ETF obligataires à très court terme pour 2027 - Morningstar](https://news.google.com/rss/articles/CBMinAFBVV95cUxOZXBnZ2o1bVRiclVjbmo5OU5JdERlcWg2N2NQaGdCcHE1MXNpaFVXelRZa2tVS3N6M1ZRS1FsZDdtQnRvX2ZKclYzTG9YOGtyejRRMFZaNDM4dUFaa2MxWFNHSzl0WVdFRWIyLUsyME9aVEVtT1ExalI1YXpZNjJBTEh0eXVsc05Na0t6MU1SZVlxLVpUQUZOTjE1LTA?oc=5)
-- [La collecte des OPCVM dépasse déjà la barre des 600 milliards d’euros - L'Agefi](https://news.google.com/rss/articles/CBMitwFBVV95cUxQTE42RnpfaS15Tzl5SUtzSUNEdEQ1Yk9CNVZyN0xBdVVOOUNybk5tcUk4VmJRbXZ6dXNPSUNNa0JaOGktMlpyOHNubHlvRlpwalMyRC1FWlN5WmFHLXd1QmV3M0FEMHpQM2p3MnR2UFFEaFYxcFZVSmVwaTBRUmNUT2NwcHZ3eS1ISUFjb3BLMExYMW14NUlsakpXMmRjOXRrYTNsdC1sNVh2VXBEX1N3Vm9OdGR2MkE?oc=5)
-
-### L'Agefi ETF thematique
-- [BlackRock dévoile un ETF actif pour exploiter les rotations thématiques des marchés - L'Agefi](https://news.google.com/rss/articles/CBMirAFBVV95cUxOZFcxWGVMcFB5RE8xYVBLa3pBNjlTczhiUHRxb0gyNkh0WkhRWmpYaDlVRjZTc2RfT01BUUNJUE1ZZnp4QWRVOUJQSll5bHBvMjFkeUxvQlNjWVZzNTdpeTB5MU9wXzNaaWU2TmF4dHZjXzY0bExGX0RaOTV2a2d6dGZwTmNSQTVlLVdkYzRpM0NjQTlmNEYzWVZOLUF1TnB2S1prVklZT0RoOXVW?oc=5)
+- [Quel ETF pour mon plan d’épargne en actions ? Edition 2025 - Morningstar](https://news.google.com/rss/articles/CBMilwFBVV95cUxQUDJXS1RvYUgyMmQ0WHRmdXk4ZVpHanBzOUw2RVJDMkxiSllrc01EeTJMQWVMVC03YktGNEhEV2ROTmZ5RU1ucnowcFpPOTVYTG1XRzI2U2hnbXdMdThMSHRrUGFuMENWRWY1UzYyRzRhTjlTZUowZ3NfcWNWM1BtcWlsa3otWlJiM3hWeUc1QkdLanlwRGRz?oc=5)
