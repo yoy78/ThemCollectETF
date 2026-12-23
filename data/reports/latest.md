@@ -1,18 +1,20 @@
-# Digest thematique - 2026-12-22
+# Digest thematique - 2026-12-23
 
 ## Signaux faibles (actualite)
 ### collecte fonds thematiques
-- [Collecte de dons : comment l’IA devient un levier stratégique pour les associations - Carenews](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbmZRWVNrd1V0V1B6c3Jtd0ZPUko5WVlnMy1oV2h4OG9UTDVzZU9JOURGWUhic2o5VkNXeVlCYmE3Rnl1cVh3U25kN1JxOURLRjB3MEdJcENkRVJ0Rk5NNVlTMmlaaUJua25SeGhqRzFLMEpLcGFvcWMxQXpNWExJM0hTWEhPcGl6cmtkbDlKbG94dzV4WmE2aHZ6ckJXaW04U0RlaGZIUk5GS2hqVVB5OW1WdV9fRHZDY09n?oc=5)
-- [Les fonds thématiques sur l’IA sont de nouveau populaires - Morningstar](https://news.google.com/rss/articles/CBMinAFBVV95cUxPMmE1UEhNejRZbk9QYU5XQ1BtejFodWdSeFBkbmZVNmlLa3RweWh0cFNWaG5POW82RnJZNFVoZTBDa0FFLWVsSkxFTFVqeUFZSVZPdnl2Q2c5WFJtV2RidWVDZnNKU0RBdERQajFYd3ZqalVfcW9nQk9tQV9GVVV0alR0WUZ6TUlMY0tRQ05WSE9wbndURms0ZHFoenk?oc=5)
+- [Eurazeo prévoit une baisse de la valeur de son portefeuille au bilan pour 2026 - Les Echos](https://news.google.com/rss/articles/CBMitAFBVV95cUxNX1RMZU1PY2FiaUs5eVZuS0xuQzZRQXI5T1I2U0hOazdkLVFvRjVIMW5xdGlwbUhmZmNWQnFBa1ByUVUzZmMyeTc4Y3M4cXIyS3VBRk5WVlRfQTN1Q3ZyeDJCR1AycFNNWUY0bUpjenV6N1Q0NXhtV2RMNXFhZFNsS19vSjMtdzdNdk5uZnhTTGtHcjNkRktFc3piN1NLNGk0Y2JUU3p1TFdSeEQzUUtnTll5V04?oc=5)
+- [VanEck a collecté plus de 13 milliards de dollars depuis le début de l’année pour sa gamme d’ETF Ucits - L'Agefi](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVGQ0ODZtWGNnOE9WSUNzT0lCX2JJOU1KS0xBT3B4Ql9GZUFIX1h2MHA2X21DcjluS2pzTkN3cFc4aFVQVkdDdkgwMi1hVUJUVV9EZDVydF9HQjA2U3VKS3FfdXZYZXRUWV8tLXZ2TnZUZkIzUkVYMHVCNW9kOW5ZT0pOYjVQRm5RNjI5ODVSbi16bDd3QUJWVW15RDNfeU5sY0YxYm5ZUUU1M0cyZWlNTWp2TS1CSXhQTnVtWnFPMFYwZ0E?oc=5)
 
 ### flux ETF thematique
-- [« Les Français font désormais la distinction entre épargner et investir » : BlackRock fait le point sur le phénomène ETF - Les Echos](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNOHlKWjBvcjRQTEc5a3JRZkwtbDhyd3lmSzYwejlBcGxLX3lpbEtiRjA2ckNfZENxZnhjc0RESXR6ZFpzQWhpQUxCMXFYd3dVSHZxV1JkUGlsWXhIbnlScUxUaHBOUWE2Rl9XcjNOYW9JRWM4d2pBT2VPdTVFWmtZbk5WQWYxUHN5WWhZdENJMkJoZ0h6M3Mydy12R2VJdHhoU1hrV25pVHlVZjNlZHRTWVJLQ1pBbnFwdEE0QzBVTHROQ0hmZUlhUkZDbVEyaWsyb2VqX3BQai1xX3JoalB0U0ZsdlFRY3VRanF1NzBRamVNM3hqaldZX2xKYw?oc=5)
-
-### palmares fonds thematiques
-- [Découvrez les ETF qui ont réalisé des performances exceptionnelles en 2026, répertoriés dans trois grandes familles : les thématiques, les géographiques et les obligataires - Investir Les Echos](https://news.google.com/rss/articles/CBMi2AJBVV95cUxOUHV4MDRVMjVDSEZ5aXJVMXkzTThIZ2F2aTJrSnRycUFGbVUwR2JMRXQ0THl0SWZLMlRnT0M0WjJDX3pheUpGSnF3X0R6VjFDSTJSZkU2NjA1YmVSZlFfMWhMb2FfQl9ZWTJQWDVET3ZjdjVoSFlteFFVQ1lVM2ppTzJXTlljTTdiWlp4TnVBNWFVcnhid0JiZm83SHJzX0JJWjZGSHZQMl8wX05ZOTlPZUtScU8tVkFWNmpMaWhUX3hsUEdybks3QjR1Q29xQnlBanhoZENmcU1oM2JrQzNJQXJlZ1RIVjJCUk05QXFzT3BtNXd3dDk2cmI0WTVGc3BvMUxlTTdISkYteHJOZ3Ruanl4VEsyaXZGR3l6ZUF6TjhJMUJiazREX0ZMdXZfNGpYenpSQmhMWWlQbkJoUUlHeTR0VGJJYllQM1pubFZHM2dldXZIWWNuUw?oc=5)
+- [Amundi renforce son offre d’ETF thématiques - allnews.ch](https://news.google.com/rss/articles/CBMinAFBVV95cUxQYkJaRF9La2VHVE1wZEZnWm4xbDlXRnE3Yk5kRVhJcTl5NUppODVIME1KZzJiLWItZC1MYkc2YklwSlpoOFpTTWRkMDJPZ0E4X2diTFdVQ0lnYkpyMXlvZHl4aEViSDVVaktDTHVaZW16VWFSY3BONkxTbnE5UE45UlNOQnotTERhTFJVb0FUV2x6R24tcXY0UGNxeVU?oc=5)
 
 ### Amundi ETF flux marche
-- [UFLT Profil ETF: Dividendes, Rendements (XETR:UFLT) - TradingView](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Temw0SU9LNWlueU5yRXRxS3BtOUtSMjFndnU0azZzaDdjUk03LVRpaHVqbTRpaUJnTEhWREdXM1NMRnZVVERrMXlOd3ZPOWVsckdKcXhiYnF2MzY0ZUM3NEtRQQ?oc=5)
+- [Rebond du marché des ETF en juin – Analyse des flux par Amundi - allnews.ch](https://news.google.com/rss/articles/CBMisAFBVV95cUxOSGdBMVVDaEJlRjRfeFNENWtxakVRWFJCRXVvVzd3WHp0b0V6ZlJQandfamZ1TjVCcnh4LVJRZ2w4LUpUZFVlaGFqOXBFSy1fRFFSTFUtaWctdWZTOHRTZ1BQczZLVnNCeHY2V25LdmE4ejJDMnBfMlBIa2hJMHdMcFJrMWhZbmFZYmNfQ1d6SGpmRjRSNVpZTkZWS2o1NFJCSGYzX3NuS2UwMzdLTkU4UQ?oc=5)
+- [Flux ETF au 3e trimestre : engouement pour l'or et arbitrage prudent sur le marché obligataire - Bourse Direct](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOd0xoNVZxYmM5aUhHU1hfcFM3OFJBMDlDQ2JldGpQSzByeTlKaHA5Mmxndi1ZWHl5OGJQSFA4QlprQ3JWNThCa09mU2RMbkk0ZXpROFUtaGJKQTZHU3htVEJLbzVGWTVIYmdyQmFvQlpjNzVUR0Q4cDFDeUJfaEZ4RXJmRW55M0FqWXBhQ1N3SzZWTDFxT2daakNJeHBqZnJEam15V1FaV0JxNmdNb0hRNnVReHBDMkk3a2dBbXZIZ3hjdGkta1duTmhXTmVNVHFxMkZTUzhGbllOTEY3MzJYaTNMREkyM3czWHhSc3Zac1QyYUdPSUUzSXRRZ2RycWNiTGl0QU10dlM2MEJzaUkxQ3dIX2VSRlVib2Qwb0ViTno1ckxRMzRvcXZJM1Vlc0l1LUlLQjk0WURjTEpZMGRaTXV3?oc=5)
 
 ### Morningstar collecte ETF Europe
-- [Quel ETF pour mon plan d’épargne en actions ? Edition 2025 - Morningstar](https://news.google.com/rss/articles/CBMilwFBVV95cUxQUDJXS1RvYUgyMmQ0WHRmdXk4ZVpHanBzOUw2RVJDMkxiSllrc01EeTJMQWVMVC03YktGNEhEV2ROTmZ5RU1ucnowcFpPOTVYTG1XRzI2U2hnbXdMdThMSHRrUGFuMENWRWY1UzYyRzRhTjlTZUowZ3NfcWNWM1BtcWlsa3otWlJiM3hWeUc1QkdLanlwRGRz?oc=5)
+- [Les meilleurs ETF à dividendes à considérer en 2027 - Morningstar](https://news.google.com/rss/articles/CBMijAFBVV95cUxORER5Vzd1bnFHR3Y5Unl4djJQTGllQnJ5YWtmZ0RXcjBqc1dvcmJiNm1zTWFaRE9sSV9CSF93TmIyWl85Q0lZcFItUm5zRW1QX1RhRFpLYlRGc1pOdXpLNldSaWVmcVF2MldUdW1MS3NrbXlhZW1KLTBaWXlLODJHVXJ6Y0w1eXVFNFhjdg?oc=5)
+- [En mars, les ETF européens se prennent les pieds dans le tapis - L'Agefi](https://news.google.com/rss/articles/CBMijwFBVV95cUxNSFc5TUlobTRWMXN6TF9sOHRGU2tDb1hpN3FQVWs4R0F3enJUREExdlBVTi13TS13NmtjTndjd3Z6VVkzV1hWRVhJZE5MdE9Zd2xUVC1CX1JKSk1FdXlrYXhQbzlSMDd1SHNRZFk5clhZZ0hSMU1sUzhOZURGMmhtZ1RaaS1MSHQ2a2NqUGZ6MA?oc=5)
+
+### L'Agefi ETF thematique
+- [L’IA sert aussi à affiner la sélection des ETF - L'Agefi](https://news.google.com/rss/articles/CBMilwFBVV95cUxPbUowVE4xQlVYc2RGdWc0R3l3dmhvR2R3Y2thRkVDY3ZqMk9kUTJ0YnV2Y3VFODVYRWtLamJKZ2JtcmpVWnpJd3FNUVNOeDNHSFhUcndqMFh1bElUaldlVjk0RkU1WjBNbkt3ajZEb0dVN2VUSWtxeEFjejZja2dPbUVza3ZiR1RkZS01LUxOU1dYbENEVTlr?oc=5)
