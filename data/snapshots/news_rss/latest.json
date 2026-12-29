@@ -1,15 +1,93 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "items": [
     {
       "category": "rotation sectorielle ETF",
-      "id": "error-980ddd5ce1efa084",
-      "label": "Erreur de collecte pour 'rotation sectorielle ETF': HTTP Error 429: Too Many Requests",
+      "id": "ea2e265fb776fd6b",
+      "label": "Bourse : la plus grande rotation sectorielle depuis 25 ans, vraiment ? - FranceTransactions.com",
       "metadata": {
-        "error": true
+        "published": "Tue, 17 Nov 2026 08:00:00 GMT",
+        "publisher": "FranceTransactions.com"
       },
       "source": "news_rss",
-      "url": ""
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQODBJS0xHazROdTFnQkNlQUJiOTd4QXVPRlgtRTc3YzM2QkE0bEE0NGQxdkJoN0RHeUlPdDR2amptMHh3YjhiT01hSVJJai1ydS1zNktkZlMtS2QzNFZxdWw1cEUxdzNkUzRQRUdyMkh4NlhPdlg2UWtOcXpzS1ZWcDE5eWptQnBMd0RCeC0yOHRnQ1ZzN2xHa0g5cmlIZ0lQdTNYM3QtR2M0bkJVVVAtSk83M2syY0VfRjZKSFIzX25XUlZSWFRURllzaFQ2dnFpclQ5R2Q0WXdMcVRDUVE?oc=5"
+    },
+    {
+      "category": "rotation sectorielle ETF",
+      "id": "e24da9937db46a2d",
+      "label": "Marché des ETF : les investisseurs privilégient la prudence et le rebond obligataire en octobre (Amundi) - Boursorama",
+      "metadata": {
+        "published": "Fri, 06 Nov 2026 08:00:00 GMT",
+        "publisher": "Boursorama"
+      },
+      "source": "news_rss",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPQTdFZzBQSHJOTXpXcU9acUViNGNrdElQWGtSLVNHSk5aT0NOS3RFWDM4MmctMkFCTVBLRHMzTllyZjI1S2xSVmFsQm84X1BKVWc3a2FDclNFTVhzaWgyUGkxeDlzT3ZyTUhOaldPcUxqZW5hVktVOFh3cXVXM0h5WWk0TERoSTVNYVhjZXpxQVM0ZUZ6RDk4OENLYU9TU0VVYlZOMTIySjJiNGxUWG01NERseFRUYXRMRWQteGtHYUhTS3JJUWFRY2lpM0Z4RjNpQnBGR0FITjVXbldRWmt3MHQ4VXdzMEgwdGU1ZUNtLTNpWHQ4bzFLQWU4WGE4UXl4d3ladExobzFyUdIBjwJBVV95cUxNSEx1UUl1cElzME1leWZUaHIwcWZpU0ZlXzBqMVVfeTR0eS1aUjEwVEFjTU1qZWEtaFNOMzE2bGNkbjBhdHhUR2lYZFNZVzRxOVVQc2FpRVg2cUNLZUY1ZGN0cURhc0Q2QU9CS1B2YjRubWtoaTBUX2hmSzNDOGgzWC00OW5sWVpaRm1fdjludExYbmp2bkhnR0Zqa1R0Mml0Q2pReFFVZjNDbUpjSmNvRDBMaXgxVFlCY04yNHpkS2N2ejEzcHpCZDh6TlR3clFfVVJaUTlab3BwOWY1RUwyVzliNlpwNVFiZGgyVndud3lpZmUtV2M1OURiSzVCTHRxbV9BN2ZXcXoyNWI1Tjh3?oc=5"
+    },
+    {
+      "category": "rotation sectorielle ETF",
+      "id": "dd9ca4c684d8ad9c",
+      "label": "VIDEO - Comment profiter des rotations sectorielles en Bourse ? - Les Echos",
+      "metadata": {
+        "published": "Thu, 04 Jun 2026 07:00:00 GMT",
+        "publisher": "Les Echos"
+      },
+      "source": "news_rss",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMWFoeEw3aTdsS1BVMzdkeWE2YW5sNUQ1cmlZRXhjV0U0QzFnRDJqSlFVV09HTWlSTlYtbTNYMTRKVTRTUmtDZHo3TzBVcXFlckhVQzJrbWFVMDloZ084aEJ1djBtcGdKMVl4RUt0U0FnX1NMQ1BBZjVFSnpZMjBVeGlWX0JCQjdRb2JRSmJGdlh5TWRCQWtrRlhLT2xfdjVkSnIzWUhFb05IWGZwY2RWd2c5UVZIQU1PZWJpZWI5XzhZbFkyeExwUXc5UQ?oc=5"
+    },
+    {
+      "category": "rotation sectorielle ETF",
+      "id": "6472f98a7d5801d2",
+      "label": "Cac 40 : Cette «rotation sectorielle» qui porte le CAC 40 (+0,8%) depuis l'issue des élections aux États-Unis - BFM Bourse",
+      "metadata": {
+        "published": "Thu, 05 Nov 2026 08:00:00 GMT",
+        "publisher": "BFM Bourse"
+      },
+      "source": "news_rss",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxObWFqd1MwaENZRklsQjlqN3lTVnJUV2hxakJsdXZuNWh5REh3b3hMb1hQWm1sZjc4Zmc1bVZKWXlIamM4aGtreWJVRFZJb3VRLUhiMi01ZURxdDAtVjNJNmtHd2ZwUWRCeHpRV1lNOExRRGNSOTI2VDVpMHZmYWJTamhJM0hNTDcyXzBpLWxkdWxLSjhZa2VXc1RvdmpEOHExOTdhU0dZQmtEV002S2NYVzZ3QU9GZTZwQVl0VFJmSjJQVVpGWEZyT1o2V1BOcDRoNVNBa1RiX1JfLWV3b0RTTl9TNWFnY3FCaGJqWXB2OS1zT3RHZHNBcVVtdHhpeWVS?oc=5"
+    },
+    {
+      "category": "rotation sectorielle ETF",
+      "id": "6586132e17a56624",
+      "label": "Rotation sectorielle : Quels secteurs prennent le relais de la Tech ? - Bourse Direct",
+      "metadata": {
+        "published": "Sat, 14 Nov 2026 04:03:12 GMT",
+        "publisher": "Bourse Direct"
+      },
+      "source": "news_rss",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOYWtxWGRVV3pHYjdGQmd1Vkwtdm5YN2w2ZDBEMk9oVC1zTTZ3R3E2T2Q4Sl9fRTc2TWlFcTdOa3owX19QQnhiSG43c095OGVzYllGYmJHS2ZlOVpBM3IzM1pHY1RnaXFDYzZKM3VFRmNoQXk2R0c2YmVuYWI2THBuUzREUGpEQktOVlBCVzdRMnNKeWlwNXFzalFySlJXR21PbmNEdHZ3WUZWUVlFdzlGbUFSRjVVZUJkQVdxUGhpUjdaU05FYXVuVk5EZzllYkI2YURBUUgzbmxMV2RfM013Ul96bmtpemtsV09xeVVaZ0tMYkVmbVhnZ0hNblJQM2N5TVc3YXpVMlNKWE9rOXNqc3R5cGJ4eUk?oc=5"
+    },
+    {
+      "category": "rotation sectorielle ETF",
+      "id": "b529e4a2d6c90296",
+      "label": "Les deux secteurs à privilégier pour le reste de l’année - ig.com",
+      "metadata": {
+        "published": "Fri, 03 Jul 2026 07:00:00 GMT",
+        "publisher": "ig.com"
+      },
+      "source": "news_rss",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOb0hMekxKY3RiajBMdlR3NGMzT0dJSWlzZW1hck5IeVJISDVrSi1fUVU1R29TSmI0NUluZW5OeUJkTXFPUlZIc0QyeXBPSlo2VVZvbF9UakxHZTBGd2VWTE9UcnJobDVSbC15bUJPRVJPVUU4bDh2NDV0QXM4c1JYQURBZG4zSzduQWZYbUlvVW1MNWFpbHZXSm05cGFISHBPTmtKbWxSdTJvcFQ1a0VwMjAtZl9ORk8xNXdrLQ?oc=5"
+    },
+    {
+      "category": "rotation sectorielle ETF",
+      "id": "02e523f18c693821",
+      "label": "BlackRock élargit son offre obligataire avec le lancement de deux ETF actifs UCITS - Option Finance",
+      "metadata": {
+        "published": "Fri, 30 Oct 2026 07:00:00 GMT",
+        "publisher": "Option Finance"
+      },
+      "source": "news_rss",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMnBhVjd2WUZSSXFNdXpTcXpKbVVPQnlsaGtqT3R0UWhtVmxlYUNKQ1hEOFZrTWtTREx6N1ZGY3BBQzc0dHA3bEpMeDl1MTFwRXpoUlFJaXRpQTdXYlVGekRjSW44VE9QRXpQZFNQYXFkMWtodGd4S0wzc1pzdHlGTExhcVowVTQ3LWlCUXM5SnVnWWY0aWNaTWlnWFdRaW80OVU3WjFEUFZ5ZFdrMkh2YkFIc203T0puSXAweTdzMXdiRFFGZTVubERKV3VJejJDMFVfY3VEZ2NqQ0RwbURBUEpEVmVERVJVbjFtMg?oc=5"
+    },
+    {
+      "category": "rotation sectorielle ETF",
+      "id": "3c704058ded68c88",
+      "label": "La rotation sectorielle s’intensifie : la valeur surpasse la croissance en 2026 - Investing.com France",
+      "metadata": {
+        "published": "Tue, 17 Feb 2026 08:00:00 GMT",
+        "publisher": "Investing.com France"
+      },
+      "source": "news_rss",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQa0p2dlp6TjNfLXo2S1ZtVnRTbElta1J2UUhqcWFldXozeUlXLVBldEFNRUFMX1UwY3FoQ0RTZnRUZGlsQlJ3c0I5ZldjV0NLbGViVHFnMjlXUjVKaVBNN1I4MGZnV2h0WFpsamZFUXU3NC0wSXgtazZKMV9kYUxkRHJZWUtrS2xFd1kzZ0ZJVndSZTh5WW45cGZBLTUzMjM1cFM1X0gxVFRYMjVDOXBTcFl4MHJJT2o0ZWZFV0t3?oc=5"
     },
     {
       "category": "collecte fonds thematiques",
@@ -35,17 +113,6 @@
     },
     {
       "category": "collecte fonds thematiques",
-      "id": "72a51e9efa8611f0",
-      "label": "Eurazeo prévoit une baisse de la valeur de son portefeuille au bilan pour 2026 - Les Echos",
-      "metadata": {
-        "published": "Wed, 23 Dec 2026 10:14:15 GMT",
-        "publisher": "Les Echos"
-      },
-      "source": "news_rss",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNX1RMZU1PY2FiaUs5eVZuS0xuQzZRQXI5T1I2U0hOazdkLVFvRjVIMW5xdGlwbUhmZmNWQnFBa1ByUVUzZmMyeTc4Y3M4cXIyS3VBRk5WVlRfQTN1Q3ZyeDJCR1AycFNNWUY0bUpjenV6N1Q0NXhtV2RMNXFhZFNsS19vSjMtdzdNdk5uZnhTTGtHcjNkRktFc3piN1NLNGk0Y2JUU3p1TFdSeEQzUUtnTll5V04?oc=5"
-    },
-    {
-      "category": "collecte fonds thematiques",
       "id": "943e4b0f905e6c15",
       "label": "SCPI diversifiées ou thématiques : pourquoi la tendance ne fait pas tout - Gestion de Fortune",
       "metadata": {
@@ -54,6 +121,17 @@
       },
       "source": "news_rss",
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPR2Q0b2pBRWNPaC1QM0l2OHpiRW1WOXdOOUtvMy1TaWVJSHJfRTJOLXUxc19wTUh4ZTJFSW94RDBibjNnSlp1NzMtZTcwTGtLNVZfTDl4R0pPZ0paOXg2ZVBZbWVVbHpvSE5TeWxrdlJIVERKR0ZaeVhSelZ5Uk9fRUxfRjJxRkYyVWZQUDFKXzQyRk1HdEgyWjBkT3ZGa3ZpOFFPeHhMUktDMXZidDdGWXByOFRiUFNROUNRSVlsMk5CNlMyTXlnWHhrdDNLTGhaUVJ1LXVSN1dWZG0yQ3dSbGJ5MWE0dmlPbldwMk5R?oc=5"
+    },
+    {
+      "category": "collecte fonds thematiques",
+      "id": "72a51e9efa8611f0",
+      "label": "Eurazeo prévoit une baisse de la valeur de son portefeuille au bilan pour 2026 - Les Echos",
+      "metadata": {
+        "published": "Wed, 23 Dec 2026 10:14:15 GMT",
+        "publisher": "Les Echos"
+      },
+      "source": "news_rss",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNX1RMZU1PY2FiaUs5eVZuS0xuQzZRQXI5T1I2U0hOazdkLVFvRjVIMW5xdGlwbUhmZmNWQnFBa1ByUVUzZmMyeTc4Y3M4cXIyS3VBRk5WVlRfQTN1Q3ZyeDJCR1AycFNNWUY0bUpjenV6N1Q0NXhtV2RMNXFhZFNsS19vSjMtdzdNdk5uZnhTTGtHcjNkRktFc3piN1NLNGk0Y2JUU3p1TFdSeEQzUUtnTll5V04?oc=5"
     },
     {
       "category": "collecte fonds thematiques",
@@ -68,25 +146,14 @@
     },
     {
       "category": "collecte fonds thematiques",
-      "id": "84d0dd8771c90928",
-      "label": "Nouveau coup de frein sur les fonds durables - Les Echos",
+      "id": "057e49455891c02a",
+      "label": "Collecte de dons : comment l’IA devient un levier stratégique pour les associations - Carenews",
       "metadata": {
-        "published": "Tue, 17 Nov 2026 08:00:00 GMT",
-        "publisher": "Les Echos"
+        "published": "Wed, 20 May 2026 07:00:00 GMT",
+        "publisher": "Carenews"
       },
       "source": "news_rss",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONG8yNm1YMWJFUXlHT3I5MW5GYlVxTWVrb0djZklzdzZXQTY5aG1raDZpVG5LNFRiYlhqa0NfMkFNbmZhWnpoRjRSMEJzYXlOUGZvODl1d3gyd1Q3RnNsVlhJUkc4LWcyY3ZpaUFYd2FWZUMwR3UybmNLcEtLSEJXYTV2djdKUEFTUjNzMEJnVUIwdnQwb0lwNE53cDFVQVBxc3k3RW5NTlhaam8?oc=5"
-    },
-    {
-      "category": "collecte fonds thematiques",
-      "id": "20ae46552ff1b05f",
-      "label": "ETF : L’IA aspire les milliards de Wall Street et la crypto change de wagon - Journal Du Coin",
-      "metadata": {
-        "published": "Fri, 24 Jul 2026 07:00:00 GMT",
-        "publisher": "Journal Du Coin"
-      },
-      "source": "news_rss",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBMRDU5X0llRVp1dWl1MHBtOER0UGhCZmF1eG9hRnU3al95TXVhUFdRWGxsV0tTRXdIcXR4Sm5OeHY0b0xmR29qaHp5bUQ4TTBlLWJOZ21UcEM2T0FGa21kY2ZfdmcwakZndjJFbFdWRW5aUm1MZVlwQ1pKNA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbmZRWVNrd1V0V1B6c3Jtd0ZPUko5WVlnMy1oV2h4OG9UTDVzZU9JOURGWUhic2o5VkNXeVlCYmE3Rnl1cVh3U25kN1JxOURLRjB3MEdJcENkRVJ0Rk5NNVlTMmlaaUJua25SeGhqRzFLMEpLcGFvcWMxQXpNWExJM0hTWEhPcGl6cmtkbDlKbG94dzV4WmE2aHZ6ckJXaW04U0RlaGZIUk5GS2hqVVB5OW1WdV9fRHZDY09n?oc=5"
     },
     {
       "category": "collecte fonds thematiques",
@@ -100,6 +167,17 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMmE1UEhNejRZbk9QYU5XQ1BtejFodWdSeFBkbmZVNmlLa3RweWh0cFNWaG5POW82RnJZNFVoZTBDa0FFLWVsSkxFTFVqeUFZSVZPdnl2Q2c5WFJtV2RidWVDZnNKU0RBdERQajFYd3ZqalVfcW9nQk9tQV9GVVV0alR0WUZ6TUlMY0tRQ05WSE9wbndURms0ZHFoenk?oc=5"
     },
     {
+      "category": "collecte fonds thematiques",
+      "id": "20ae46552ff1b05f",
+      "label": "ETF : L’IA aspire les milliards de Wall Street et la crypto change de wagon - Journal Du Coin",
+      "metadata": {
+        "published": "Fri, 24 Jul 2026 07:00:00 GMT",
+        "publisher": "Journal Du Coin"
+      },
+      "source": "news_rss",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBMRDU5X0llRVp1dWl1MHBtOER0UGhCZmF1eG9hRnU3al95TXVhUFdRWGxsV0tTRXdIcXR4Sm5OeHY0b0xmR29qaHp5bUQ4TTBlLWJOZ21UcEM2T0FGa21kY2ZfdmcwakZndjJFbFdWRW5aUm1MZVlwQ1pKNA?oc=5"
+    },
+    {
       "category": "flux ETF thematique",
       "id": "5040886af9fcb31f",
       "label": "ETF : ces secteurs d'activité qui ont fait le bonheur (et le malheur parfois) des investisseurs - Les Echos",
@@ -109,17 +187,6 @@
       },
       "source": "news_rss",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMzA1Znl1c3kyQTNRbFc3MkdkcDBHemp5R002dEZRUEMxVDhXdVNJaDVoN2xYV3dFeDdtSHlGVEFKQl9kMmg4ZU5vVWM1UGlDNDljVjV3S2ZHcWJNOHo2d3Jtd0ZUaUU2YmR6cG1WeWlUUHBkcERTcFRpMTczN2ZTX3lLdGF1VWNqYWRVSTJFWVAwVzZBSktjLWRMMENKb1c2RlM5X2NTRjZ1U3MxejRzSFEya3g5NmM2bE5PV3Z1Ym1kbkc4bVZlR2o0N2xHejRqQV9MOGk0cWtmZ0U?oc=5"
-    },
-    {
-      "category": "flux ETF thematique",
-      "id": "a598bf1331463e8f",
-      "label": "ETF : évolution des flux et tendances du marché en 2026 - Club Patrimoine",
-      "metadata": {
-        "published": "Mon, 21 Sep 2026 07:00:00 GMT",
-        "publisher": "Club Patrimoine"
-      },
-      "source": "news_rss",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5NOXdOQm4zZGhGMDA0N0ZoaWp6aVBTY1NxNl9XaXFzNTZ5WXo0N2Z0Skh0aFVRUndJZC1uRDZndV90SHctbVF0SmpCY194WVh3M3I2MUl6Nll4c2pFNEdKbmozeDFRUzNLQ093amNfNWZ2Mnc?oc=5"
     },
     {
       "category": "flux ETF thematique",
@@ -156,14 +223,25 @@
     },
     {
       "category": "flux ETF thematique",
-      "id": "b352d4f9037b9d57",
-      "label": "Amundi lance trois ETF thématiques axés sur l’IA et les technologies du futur - ABC Bourse",
+      "id": "a598bf1331463e8f",
+      "label": "ETF : évolution des flux et tendances du marché en 2026 - Club Patrimoine",
       "metadata": {
-        "published": "Tue, 13 Oct 2026 07:00:00 GMT",
-        "publisher": "ABC Bourse"
+        "published": "Wed, 22 Apr 2026 07:00:00 GMT",
+        "publisher": "Club Patrimoine"
       },
       "source": "news_rss",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNV0poekpjc0dPbHlaamVNSzl5SUpxUUFVczI4d180WXVRdi1ZWWdwVTZtOG9wVTg1ZzlneWFjX2N5S3JXLUNRSkFSRGxYZjI1dE1fUUhwb0htaTRqX3lBWWJFWGVjMENDSG9BMDYzdTZzM25mLW81VUEwYWhUbFBFYkRzajNYVkw1R3I1QllvWFYtSDYzOTdGUHZLR3RuUHpCTGg5VW9VVEVGODA1XzRmV21CSGo4dkF4?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5NOXdOQm4zZGhGMDA0N0ZoaWp6aVBTY1NxNl9XaXFzNTZ5WXo0N2Z0Skh0aFVRUndJZC1uRDZndV90SHctbVF0SmpCY194WVh3M3I2MUl6Nll4c2pFNEdKbmozeDFRUzNLQ093amNfNWZ2Mnc?oc=5"
+    },
+    {
+      "category": "flux ETF thematique",
+      "id": "94eaefa167a4d2d2",
+      "label": "Amundi renforce son offre d’ETF thématiques - allnews.ch",
+      "metadata": {
+        "published": "Tue, 13 Oct 2026 07:00:00 GMT",
+        "publisher": "allnews.ch"
+      },
+      "source": "news_rss",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYkJaRF9La2VHVE1wZEZnWm4xbDlXRnE3Yk5kRVhJcTl5NUppODVIME1KZzJiLWItZC1MYkc2YklwSlpoOFpTTWRkMDJPZ0E4X2diTFdVQ0lnYkpyMXlvZHl4aEViSDVVaktDTHVaZW16VWFSY3BONkxTbnE5UE45UlNOQnotTERhTFJVb0FUV2x6R24tcXY0UGNxeVU?oc=5"
     },
     {
       "category": "flux ETF thematique",
@@ -178,47 +256,14 @@
     },
     {
       "category": "flux ETF thematique",
-      "id": "94eaefa167a4d2d2",
-      "label": "Amundi renforce son offre d’ETF thématiques - allnews.ch",
+      "id": "b352d4f9037b9d57",
+      "label": "Amundi lance trois ETF thématiques axés sur l’IA et les technologies du futur - ABC Bourse",
       "metadata": {
         "published": "Tue, 13 Oct 2026 07:00:00 GMT",
-        "publisher": "allnews.ch"
+        "publisher": "ABC Bourse"
       },
       "source": "news_rss",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYkJaRF9La2VHVE1wZEZnWm4xbDlXRnE3Yk5kRVhJcTl5NUppODVIME1KZzJiLWItZC1MYkc2YklwSlpoOFpTTWRkMDJPZ0E4X2diTFdVQ0lnYkpyMXlvZHl4aEViSDVVaktDTHVaZW16VWFSY3BONkxTbnE5UE45UlNOQnotTERhTFJVb0FUV2x6R24tcXY0UGNxeVU?oc=5"
-    },
-    {
-      "category": "palmares fonds thematiques",
-      "id": "a6a40f0fd11da829",
-      "label": "Découvrez les ETF qui ont réalisé des performances exceptionnelles en 2026, répertoriés dans trois grandes familles : les thématiques, les géographiques et les obligataires - Investir Les Echos",
-      "metadata": {
-        "published": "Wed, 16 Dec 2026 08:00:00 GMT",
-        "publisher": "Investir Les Echos"
-      },
-      "source": "news_rss",
-      "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOUHV4MDRVMjVDSEZ5aXJVMXkzTThIZ2F2aTJrSnRycUFGbVUwR2JMRXQ0THl0SWZLMlRnT0M0WjJDX3pheUpGSnF3X0R6VjFDSTJSZkU2NjA1YmVSZlFfMWhMb2FfQl9ZWTJQWDVET3ZjdjVoSFlteFFVQ1lVM2ppTzJXTlljTTdiWlp4TnVBNWFVcnhid0JiZm83SHJzX0JJWjZGSHZQMl8wX05ZOTlPZUtScU8tVkFWNmpMaWhUX3hsUEdybks3QjR1Q29xQnlBanhoZENmcU1oM2JrQzNJQXJlZ1RIVjJCUk05QXFzT3BtNXd3dDk2cmI0WTVGc3BvMUxlTTdISkYteHJOZ3Ruanl4VEsyaXZGR3l6ZUF6TjhJMUJiazREX0ZMdXZfNGpYenpSQmhMWWlQbkJoUUlHeTR0VGJJYllQM1pubFZHM2dldXZIWWNuUw?oc=5"
-    },
-    {
-      "category": "palmares fonds thematiques",
-      "id": "648da21f57793184",
-      "label": "Fonds durables ou éco-responsables : liste, labels, comment investir - Tout Sur Mes Finances",
-      "metadata": {
-        "published": "Wed, 28 Oct 2026 07:00:00 GMT",
-        "publisher": "Tout Sur Mes Finances"
-      },
-      "source": "news_rss",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNT3dEYlRlZjFlTkhpQjFYOFFDQ0Z1Vzg5bFRRQzFlZGQteUVCWHFhVzRKSm16MFFvT1F4VmEyaUhLc2pJbWIyZEIxMDk0U3RGd3VjTzNaNHpvcGZVTW9vS0pKX2RBQi1jUllXWldodC1wSmFvdDZpVV8wUF9Ud0ZnbkJqaDlCN25q?oc=5"
-    },
-    {
-      "category": "palmares fonds thematiques",
-      "id": "9e6564d1fdb480ab",
-      "label": "Palmarès de la gestion active : l'obligataire reste la clé du succès - Les Echos",
-      "metadata": {
-        "published": "Tue, 01 Sep 2026 07:00:00 GMT",
-        "publisher": "Les Echos"
-      },
-      "source": "news_rss",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQW9UbGJhYUZTRElpNUlseDlTeDNFOTZ1ZWtkM1JoRWcwM3V3OVVwQ3BadWJ5dTdHYVhDR1ZSSUFZdWFsajJtZ2xYbHUxY3JHUW5aQkl3RFJlNWZSdlZVSHN0Z202TFNOaDNZTGtrREFGUURNQW4wN21yY3RGQ3I3N2YwanpiM195VnF0b2xJRnRsSEZQemNUanBNX1RNOUYyUTg1dXlSTkU3Zm94VlNrSldFTU9nSG5Rbm04eWo4QWFyQzNfRXhV?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNV0poekpjc0dPbHlaamVNSzl5SUpxUUFVczI4d180WXVRdi1ZWWdwVTZtOG9wVTg1ZzlneWFjX2N5S3JXLUNRSkFSRGxYZjI1dE1fUUhwb0htaTRqX3lBWWJFWGVjMENDSG9BMDYzdTZzM25mLW81VUEwYWhUbFBFYkRzajNYVkw1R3I1QllvWFYtSDYzOTdGUHZLR3RuUHpCTGg5VW9VVEVGODA1XzRmV21CSGo4dkF4?oc=5"
     },
     {
       "category": "palmares fonds thematiques",
@@ -233,6 +278,17 @@
     },
     {
       "category": "palmares fonds thematiques",
+      "id": "a6a40f0fd11da829",
+      "label": "Découvrez les ETF qui ont réalisé des performances exceptionnelles en 2026, répertoriés dans trois grandes familles : les thématiques, les géographiques et les obligataires - Les Echos",
+      "metadata": {
+        "published": "Wed, 16 Dec 2026 08:00:00 GMT",
+        "publisher": "Les Echos"
+      },
+      "source": "news_rss",
+      "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOUHV4MDRVMjVDSEZ5aXJVMXkzTThIZ2F2aTJrSnRycUFGbVUwR2JMRXQ0THl0SWZLMlRnT0M0WjJDX3pheUpGSnF3X0R6VjFDSTJSZkU2NjA1YmVSZlFfMWhMb2FfQl9ZWTJQWDVET3ZjdjVoSFlteFFVQ1lVM2ppTzJXTlljTTdiWlp4TnVBNWFVcnhid0JiZm83SHJzX0JJWjZGSHZQMl8wX05ZOTlPZUtScU8tVkFWNmpMaWhUX3hsUEdybks3QjR1Q29xQnlBanhoZENmcU1oM2JrQzNJQXJlZ1RIVjJCUk05QXFzT3BtNXd3dDk2cmI0WTVGc3BvMUxlTTdISkYteHJOZ3Ruanl4VEsyaXZGR3l6ZUF6TjhJMUJiazREX0ZMdXZfNGpYenpSQmhMWWlQbkJoUUlHeTR0VGJJYllQM1pubFZHM2dldXZIWWNuUw?oc=5"
+    },
+    {
+      "category": "palmares fonds thematiques",
       "id": "51822f568343c751",
       "label": "Les 50 sociétés de gestion qui comptent - Sélection 2026 - Option Finance",
       "metadata": {
@@ -241,6 +297,17 @@
       },
       "source": "news_rss",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcTdjbWtlaEVyMTlFWFBEVEtBdFBFQ1M5TzRYeUd1b2R4VFhualBKdHJMWVRrWWs2NHVIX3RaMlZnV3d3OG1OWE5xeWVXRDZTM2VYcDlPQWNtdVkwbFdWVFFHRTZOekc1aDFpTkFrM2NadFVLWjJrTVJieHlKUExZX0xadEF2ejBwUTM1d05xdHJ5Q3ZnZGFlSUNPZl9DaF9LUHhIN25Eb3NVbjZjX2U5S09hMTk?oc=5"
+    },
+    {
+      "category": "palmares fonds thematiques",
+      "id": "648da21f57793184",
+      "label": "Fonds durables ou éco-responsables : liste, labels, comment investir - Tout Sur Mes Finances",
+      "metadata": {
+        "published": "Wed, 28 Oct 2026 07:00:00 GMT",
+        "publisher": "Tout Sur Mes Finances"
+      },
+      "source": "news_rss",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNT3dEYlRlZjFlTkhpQjFYOFFDQ0Z1Vzg5bFRRQzFlZGQteUVCWHFhVzRKSm16MFFvT1F4VmEyaUhLc2pJbWIyZEIxMDk0U3RGd3VjTzNaNHpvcGZVTW9vS0pKX2RBQi1jUllXWldodC1wSmFvdDZpVV8wUF9Ud0ZnbkJqaDlCN25q?oc=5"
     },
     {
       "category": "palmares fonds thematiques",
@@ -255,14 +322,25 @@
     },
     {
       "category": "palmares fonds thematiques",
-      "id": "51d21fab6a515b9b",
-      "label": "Fonds thématiques, bien choisir ses investissements durables - Boursorama",
+      "id": "9e6564d1fdb480ab",
+      "label": "Palmarès de la gestion active : l'obligataire reste la clé du succès - Les Echos",
       "metadata": {
-        "published": "Mon, 06 Nov 2023 08:00:00 GMT",
-        "publisher": "Boursorama"
+        "published": "Tue, 01 Sep 2026 07:00:00 GMT",
+        "publisher": "Les Echos"
       },
       "source": "news_rss",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZFh1dmVhVFAxOGd1cDE5bXhoUG9YX0dRM1c3Q3VaNUF2VlpqdGZnbWJsai1NeUdldGZtOU5STXRfaWNRVUFyN1p3c1ZYVzE3S1ZaRkxvUmY0MVhBZFFjNXNwN2pVTjQ0WVc3LTlQcWRJX2s2N0RTNDZXaWMtdTNIVE1xaGJDU2I5OGhtSjZ4ZXUtMlRRRWNoNjdzdDQzTlY4V2NUVnVQV0RLTEdVRnpvYmQ2R0V1dlZXSWpHQ3E1eHYwRV8xZnBJNkFVVlJ6d1RjRmpLa09iUFY3XzdYLVdkSNIB5gFBVV95cUxPbmNxSEVkTlBqUnNaNi1mQ0xjUUg1YlltRXdMOHNwekp4aVQza0FKUTVvc0RnWDczR0pRUzQ2ZzBlRWh5NFJvU0oxTlItV2djOUhxR3VuYXFaN3lkZE9BTzZrV3haZDVsWDgyMU5neU5kd0pGYnBkVmlfUzdVQ1hjTWs2eVR6ejJ5VWxLXzBjSHFjVGFmMS1GZVhPSEdIQlV1ZjZIS2hFckpaN1FkLV9Qb2FTN2hsS19QeEpscE1GS2VHXzh2WEhoTEhIY0FDai1zOWxzY0JYSEhYbVJZUm5iaHM4MGtwdw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQW9UbGJhYUZTRElpNUlseDlTeDNFOTZ1ZWtkM1JoRWcwM3V3OVVwQ3BadWJ5dTdHYVhDR1ZSSUFZdWFsajJtZ2xYbHUxY3JHUW5aQkl3RFJlNWZSdlZVSHN0Z202TFNOaDNZTGtrREFGUURNQW4wN21yY3RGQ3I3N2YwanpiM195VnF0b2xJRnRsSEZQemNUanBNX1RNOUYyUTg1dXlSTkU3Zm94VlNrSldFTU9nSG5Rbm04eWo4QWFyQzNfRXhV?oc=5"
+    },
+    {
+      "category": "palmares fonds thematiques",
+      "id": "4cd519359a146407",
+      "label": "Quel ETF IA acheter en 2026 ? Notre sélection des meilleurs fonds - Cryptoast",
+      "metadata": {
+        "published": "Thu, 07 May 2026 07:00:00 GMT",
+        "publisher": "Cryptoast"
+      },
+      "source": "news_rss",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1hX2FTZ0plMmFUY0h1Vnh6ajNiWXN5ZE91X3k1WWlJQlpxRWlHZGpKWEdIWHhHR2dyaFZZRUNMZllPcXhlRlA1clF2VFhDbjhkRXFB?oc=5"
     },
     {
       "category": "palmares fonds thematiques",
@@ -332,14 +410,14 @@
     },
     {
       "category": "Amundi ETF flux marche",
-      "id": "87952120f445c8ea",
-      "label": "Prix et graphique de l'ETF DEFS — EURONEXT:DEFS - TradingView",
+      "id": "701588bb76c049e0",
+      "label": "Prix et graphique de l'ETF GPEA — EURONEXT:GPEA - TradingView",
       "metadata": {
-        "published": "Tue, 15 Sep 2026 07:00:00 GMT",
+        "published": "Sun, 05 Jul 2026 07:00:00 GMT",
         "publisher": "TradingView"
       },
       "source": "news_rss",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XSEhUVTVyTDFBeDJUZ1pHMHVYSTZ5QzdPdWh1UXNxc0s1VkhoREk3Nk9pRkFGRTZoc0gzR3RBYVRfZng1Y2tQVE56TTBJeDR5U0F3aUthZktpdWNCUnc?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBCbFNtak0zbGtrelE2S0h1WVJsRWZ5bUtYLThwcXNVQVBpa1NSZUpxVW82MmVVT2VnY2pMQTdGS0FrRG5qOU9wUE4xUkU5TVpwX3lKblV0cUpRVC0zc0E?oc=5"
     },
     {
       "category": "Amundi ETF flux marche",
@@ -354,14 +432,14 @@
     },
     {
       "category": "Amundi ETF flux marche",
-      "id": "b8078fe67a0f49cf",
-      "label": "Amundi : le marché des ETF UCITS porté par le dynamisme des actions durant l'été - Bourse Direct",
+      "id": "bc9eb1c799b9b3d0",
+      "label": "Troisième trimestre record pour les ETF et forte demande de diversification – Analyse des flux par Amundi - allnews.ch",
       "metadata": {
-        "published": "Thu, 10 Sep 2026 07:00:00 GMT",
-        "publisher": "Bourse Direct"
+        "published": "Thu, 08 Oct 2026 07:00:00 GMT",
+        "publisher": "allnews.ch"
       },
       "source": "news_rss",
-      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPVVZubU5rcnd1MjQwaXQyY1d6VXUzSHZ4Mkp4M2doSGFBNkVSRXhJRkdBVkhRSFJVSFNjcFQ2MlZrNVhuR2k0dVRaUk9mcm5mSjNLTEtLTTUzSjZWdjdDd2pyS1RWbnVmTExPRzR2NGJpTlZtQ2U4dV9lSnhWSFpVY3J2QVlkN19tTWMzWDZ6V2JydS14SWV0ZkdOTmxHMXMwdFhSRXhINEs4YU5KZWVqRlRBbHRUal92eHU0cVpzY0FmMVNyT2l1cUZRbFEtLW50bGk1VXB1Wmk1V0ZuUUVybkNHNTUwQkVoMjg0VjJvdi1GVzJBTURMakNHZzd6UldvdFp3NUJjZVJjRWhTbDJKeFVfaEU4NGR1UlVUU1VDQnpMRWl5Z1ZfYTg4TGF3blE?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNFgtd29TLTM3NFRnd1RmamJrVjUxV3FIYXllZG5hT18yTkVmOGpRYldURDYxWjhWaXBIZDl4OENXOFgyaDhCaDNFb3BjZ0RYTHZHdnVrQlEwWTB4VGdLR3E2V3JRTVhkY3hFQUZmdDF2dWpvUWM5dDZGRG43NURMM2V4WmR1TFAybEZ2T1ozNjQ3MEJhMThXeC1kUFBwTDFicl9qN2RjU1dzSnliTy0xbVNLQ0tVSGxWMWc5d3hNOVFRaHhyZVRCWnlB?oc=5"
     },
     {
       "category": "Morningstar collecte ETF Europe",
@@ -376,17 +454,6 @@
     },
     {
       "category": "Morningstar collecte ETF Europe",
-      "id": "7988e343a96b5292",
-      "label": "ETF : quatre tendances élargissent les choix des investisseurs - Zoom Invest",
-      "metadata": {
-        "published": "Wed, 23 Dec 2026 18:03:00 GMT",
-        "publisher": "Zoom Invest"
-      },
-      "source": "news_rss",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb0h3bG5oV2p0VU43NGVCaGVJRnJBUWNzUjJTQTBEd182X3NkY2dVOG1RRVBWRkduUS15Ylp1a3EyNmFFUXNJcDFNbEtmSmlxT3lUdVFlNmZBb2VvZ0taTzhrNjY2YkVfM1RLRllFYWpaLWpxeE42T1hKeERxTi1URUNYUk9QNXladjZaX0VkaWJ1MUdvSUNfT0JFOTg1aTlmOVlTSEZHUzFwbEJZaGxGOGt0SVpKV1hPMlE?oc=5"
-    },
-    {
-      "category": "Morningstar collecte ETF Europe",
       "id": "133ab858e2ecb7d2",
       "label": "Les ETF actifs vont-ils conquérir l’Europe ? - Morningstar",
       "metadata": {
@@ -398,6 +465,28 @@
     },
     {
       "category": "Morningstar collecte ETF Europe",
+      "id": "7f868269945a53d0",
+      "label": "Les 3 meilleurs ETF obligataires à très court terme pour 2027 - Morningstar",
+      "metadata": {
+        "published": "Thu, 17 Dec 2026 08:00:00 GMT",
+        "publisher": "Morningstar"
+      },
+      "source": "news_rss",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZXBnZ2o1bVRiclVjbmo5OU5JdERlcWg2N2NQaGdCcHE1MXNpaFVXelRZa2tVS3N6M1ZRS1FsZDdtQnRvX2ZKclYzTG9YOGtyejRRMFZaNDM4dUFaa2MxWFNHSzl0WVdFRWIyLUsyME9aVEVtT1ExalI1YXpZNjJBTEh0eXVsc05Na0t6MU1SZVlxLVpUQUZOTjE1LTA?oc=5"
+    },
+    {
+      "category": "Morningstar collecte ETF Europe",
+      "id": "7988e343a96b5292",
+      "label": "ETF : quatre tendances élargissent les choix des investisseurs - Zoom Invest",
+      "metadata": {
+        "published": "Wed, 23 Dec 2026 18:03:00 GMT",
+        "publisher": "Zoom Invest"
+      },
+      "source": "news_rss",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb0h3bG5oV2p0VU43NGVCaGVJRnJBUWNzUjJTQTBEd182X3NkY2dVOG1RRVBWRkduUS15Ylp1a3EyNmFFUXNJcDFNbEtmSmlxT3lUdVFlNmZBb2VvZ0taTzhrNjY2YkVfM1RLRllFYWpaLWpxeE42T1hKeERxTi1URUNYUk9QNXladjZaX0VkaWJ1MUdvSUNfT0JFOTg1aTlmOVlTSEZHUzFwbEJZaGxGOGt0SVpKV1hPMlE?oc=5"
+    },
+    {
+      "category": "Morningstar collecte ETF Europe",
       "id": "639bfe9a15815b92",
       "label": "Les ETF actifs démarrent l’année 2026 en force - Morningstar",
       "metadata": {
@@ -406,6 +495,17 @@
       },
       "source": "news_rss",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbm1wWkY2VzZqdEwyTUtObDFWbUxEMG9PZm8wdzVxcERwRG9zODg0Q0pHZWNWbHp3S0VZMDgxOW9LVE5LZ200WDdDRUw1OTVhRTF3U2NlTmFta2kxbkpJU25QSzdiSW9pTUdWOV9YajdYUlJiZDc3dWRuaE1Ca1hqTHRJZGZMZkly?oc=5"
+    },
+    {
+      "category": "Morningstar collecte ETF Europe",
+      "id": "3f5422bb4a6030e4",
+      "label": "Les investisseurs européens en ETF ne se laissent pas impressionner par la faiblesse du secteur technologique américain en juillet - Morningstar",
+      "metadata": {
+        "published": "Wed, 12 Aug 2026 07:00:00 GMT",
+        "publisher": "Morningstar"
+      },
+      "source": "news_rss",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNcTJMWXFmRi1rR1FBN2VVWEtmc3FaQjhxajZOeW1ld1FEdHhGQ0xkMWNIRzlRQTM0T1JVOUl3eGFSWm05U2c2MnNFNWdGRGlBTDdLQU5vdWE4Y053cW1TcDNyUGxTM2tfNmlSNFFCZldfYVlpR1VKQzY0aHRpbDh0M0h5cEt5UVhza0V3QjEtbGxYRkJZWldnbnVUa0tlQjJwSlJNNVV1OERSQThtQ3NlWE9CUkl0b0JaZFJBOXlkN3JKZkhnOE1wOTdnenpRX09ZaUNzQ2JZUWF5b011djBrQk9IbTl6T3g3Nm9DMERXY1l1NXl1b3IzbzR3?oc=5"
     },
     {
       "category": "Morningstar collecte ETF Europe",
@@ -428,28 +528,6 @@
       },
       "source": "news_rss",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQW9UbGJhYUZTRElpNUlseDlTeDNFOTZ1ZWtkM1JoRWcwM3V3OVVwQ3BadWJ5dTdHYVhDR1ZSSUFZdWFsajJtZ2xYbHUxY3JHUW5aQkl3RFJlNWZSdlZVSHN0Z202TFNOaDNZTGtrREFGUURNQW4wN21yY3RGQ3I3N2YwanpiM195VnF0b2xJRnRsSEZQemNUanBNX1RNOUYyUTg1dXlSTkU3Zm94VlNrSldFTU9nSG5Rbm04eWo4QWFyQzNfRXhV?oc=5"
-    },
-    {
-      "category": "Morningstar collecte ETF Europe",
-      "id": "11b042498fc51b9e",
-      "label": "Les fonds de transition énergétique ont pris leur revanche au premier semestre - Les Echos",
-      "metadata": {
-        "published": "Fri, 24 Jul 2026 07:00:00 GMT",
-        "publisher": "Les Echos"
-      },
-      "source": "news_rss",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMklRRWVhTDRQYUFUTzF5M0FVVWFvZjBzVDVnYmtoT2hMZjBYVkQxRmZseWJrcHFXeWVYSDRGX1plZ3FQQkdsVW1NdVRNQ3BkWmFFQWZkVlF3T2tIek5VUVN0RHlHc24xQ256SVllcmJpZzNqT1RTb0FtamtFX1o0Q25HSGxRRDdWMWlFSUw1cVFQLVZTVldFdHljR2RHUjhqZlpIMXFEdVk4UEgyOGhSUk5QaFBOTlZxRy1VMlpYYUs5NXhSNUNRNUxwMmxwQ1VadTd4WnFXeGw?oc=5"
-    },
-    {
-      "category": "Morningstar collecte ETF Europe",
-      "id": "e53d06ee50792787",
-      "label": "La collecte des OPCVM dépasse déjà la barre des 600 milliards d’euros - L'Agefi",
-      "metadata": {
-        "published": "Fri, 23 Oct 2026 07:00:00 GMT",
-        "publisher": "L'Agefi"
-      },
-      "source": "news_rss",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTE42RnpfaS15Tzl5SUtzSUNEdEQ1Yk9CNVZyN0xBdVVOOUNybk5tcUk4VmJRbXZ6dXNPSUNNa0JaOGktMlpyOHNubHlvRlpwalMyRC1FWlN5WmFHLXd1QmV3M0FEMHpQM2p3MnR2UFFEaFYxcFZVSmVwaTBRUmNUT2NwcHZ3eS1ISUFjb3BLMExYMW14NUlsakpXMmRjOXRrYTNsdC1sNVh2VXBEX1N3Vm9OdGR2MkE?oc=5"
     },
     {
       "category": "L'Agefi ETF thematique",
